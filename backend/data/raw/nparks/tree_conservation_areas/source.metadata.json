@@ -1,0 +1,79 @@
+{
+  "dataset_id": "d_52b9eabe398353bd6acd9aee15b13f72",
+  "name": "Tree Conservation Area",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_52b9eabe398353bd6acd9aee15b13f72/view",
+  "source_last_updated_at": "2026-10-29T10:06:53+08:00",
+  "retrieved_at": "2026-11-27T02:56:04.646569+00:00",
+  "dataset_size_bytes": 148544,
+  "downloaded_bytes": 148544,
+  "file": "source.geojson",
+  "description": "On 2 August 1991, in an effort to control indiscriminate felling of mature trees, two areas in the South Central and Eastern parts of Singapore were gazetted as Tree Conservation Areas [under the Parks and Trees (Preservation of Trees) Order 1991]. The two Tree Conservation Areas (TCAs) were selected based on the extent of greenery and the number of mature trees within the areas that are worth conserving. These mature trees provide the lush verdant and wooded ambience to enhance the beauty of the environment. Some of these trees have taken as long as 50 to 100 years to reach their present size.\r\n\r\nThe gazette requires written permission for proposals to fell any mature tree to be obtained from the Commissioner of Parks & Recreation. Mature trees are defined as trees with girth more than one metre measured half a metre from the ground. This applies to developers as well as owners of private properties and even if no development works are being undertaken.\r\n\r\nThis dataset presents the indicative extent of the two TCAs.",
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "NAME",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "REGION",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "MORE_INFO",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.AREA",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.LEN",
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RideScapes</string>
+    <string name="ride_location_channel">Active ride location</string>
+    <string name="ride_location_channel_description">Shows a visible notification while you choose to share your ride location.</string>
+    <string name="geofence_channel">Stop reminders</string>
+    <string name="geofence_channel_description">A reminder when you are near a designated stop. Audio still requires an explicit stop.</string>
+</resources>

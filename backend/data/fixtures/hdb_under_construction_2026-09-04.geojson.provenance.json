@@ -1,0 +1,16 @@
+{
+  "name": "HDB Cycling Paths Under-Construction (GEOJSON)",
+  "publisher": "Housing & Development Board",
+  "dataset_id": "d_9e363d0eb7910dc7f53c44e4fe654586",
+  "source_url": "https://data.gov.sg/datasets/d_9e363d0eb7910dc7f53c44e4fe654586/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-22T06:40:00Z",
+  "source_last_updated_at": "2026-09-04T10:06:48+08:00",
+  "attribution": "Contains information from the HDB Cycling Paths Under-Construction (GEOJSON) dataset, Housing & Development Board, via data.gov.sg.",
+  "modifications": "None. Full snapshot archived.",
+  "usage_note": "Planned/under-construction only. Never part of the operational routing network.",
+  "fixture_file": "hdb_under_construction_2026-09-04.geojson",
+  "fixture_bytes": 2881000,
+  "fixture_sha256": "78f4f3eca10c1d68a76b7dd3c5e8b0c9163d9b750c848075adfa1effdd20e582",
+  "prepared_at": "2026-11-22T06:49:38.781354+00:00"
+}

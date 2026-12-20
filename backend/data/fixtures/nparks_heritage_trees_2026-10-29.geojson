@@ -1,0 +1,4596 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "HERITAGETREES",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9885257001884, 1.407340150077526 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16321,
+				"NAME" : "Sonneratia alba J. Smith",
+				"DESCRIPTION" : "Common Name : Mangrove Apple. Found in Pulau Ubin, near Chek Jawa, from House No. 1 on the left",
+				"HT" : "HT 2007-163",
+				"LANDYADDRESSPOINT" : 43242.61389999,
+				"LANDXADDRESSPOINT" : 45272.4221,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-163/",
+				"INC_CRC" : "44CEB8370D19F9EE",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9882917002536, 1.407361319633069 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16322,
+				"NAME" : "Sonneratia alba J. Smith",
+				"DESCRIPTION" : "Common Name : Mangrove Apple. Found in Pulau Ubin, near Chek Jawa,  from House No. 1 on the right",
+				"HT" : "HT 2007-162",
+				"LANDYADDRESSPOINT" : 43244.95299998,
+				"LANDXADDRESSPOINT" : 45246.3809,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-162/",
+				"INC_CRC" : "87B4659B6CD739BE",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84763341882136, 1.2952937983989612 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16323,
+				"NAME" : "Dalbergia oliveri",
+				"DESCRIPTION" : "Common Name : Black Rosewood. Found in Fort Canning Park, Fort Green",
+				"HT" : "HT 2014-224",
+				"LANDYADDRESSPOINT" : 30852.53049999,
+				"LANDXADDRESSPOINT" : 29593.1162,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-224/",
+				"INC_CRC" : "B4951602D6970963",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81540929966516, 1.3159575802288401 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16324,
+				"NAME" : "Hopea odorata Roxb.",
+				"DESCRIPTION" : "Common Name : Chengal Pasir. Found in Singapore Botanic Gardens, Lawn XA",
+				"HT" : "HT 2015-246",
+				"LANDYADDRESSPOINT" : 33137.42779999,
+				"LANDXADDRESSPOINT" : 26006.8704,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-246/",
+				"INC_CRC" : "182A6354F41B473A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81799299963001, 1.308248590431449 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16325,
+				"NAME" : "Tectona grandis L.f.",
+				"DESCRIPTION" : "Common Name : Teak. Found in Singapore Botanic Gardens, along Office Ring Road, Botany Centre",
+				"HT" : "HT 2014-234",
+				"LANDYADDRESSPOINT" : 32285.00539999,
+				"LANDXADDRESSPOINT" : 26294.406,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-234/",
+				"INC_CRC" : "A0B673B36269098D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8400306954244, 1.3075712757153206 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16326,
+				"NAME" : "Sandoricum koetjape (Burm. f.) Merr.",
+				"DESCRIPTION" : "Common Name : Santol. Found in Clemenceau Ave North, near lamp-post No. 8, opposite Blk 100 Cavenagh House",
+				"HT" : "HT 2020-313",
+				"LANDYADDRESSPOINT" : 32210.10719999,
+				"LANDXADDRESSPOINT" : 28746.9961,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-313/",
+				"INC_CRC" : "117A3026EA1E8263",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82112824135739, 1.30292854107454 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16327,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in Tanglin Rd near Hse No 287",
+				"HT" : "HT 2016-276",
+				"LANDYADDRESSPOINT" : 31696.73979999,
+				"LANDXADDRESSPOINT" : 26643.3263,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-276/",
+				"INC_CRC" : "515B68E359B00B02",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81735081326181, 1.268674208206839 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16328,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Seah Im Road, at far end of public carpark",
+				"HT" : "HT 2005-134",
+				"LANDYADDRESSPOINT" : 27909.07479999,
+				"LANDXADDRESSPOINT" : 26222.9092,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-134/",
+				"INC_CRC" : "8A0A331A12B501D3",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84633177500358, 1.292552326590616 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16329,
+				"NAME" : "Artocarpus elasticus Reinw. ex Blume",
+				"DESCRIPTION" : "Common Name : Terap. Found in Fort Canning Park, along 14th Century Walk of History",
+				"HT" : "HT 2001-12",
+				"LANDYADDRESSPOINT" : 30549.39189999,
+				"LANDXADDRESSPOINT" : 29448.2562,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-12/",
+				"INC_CRC" : "62CA57331ED5197F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98047684595349, 1.387641844037961 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16330,
+				"NAME" : "Terminalia subspathulata King",
+				"DESCRIPTION" : "Common Name : Medang Salah. Found in Changi, Loyang Avenue near junction with Halton Road",
+				"HT" : "HT 2003-125",
+				"LANDYADDRESSPOINT" : 41064.40969999,
+				"LANDXADDRESSPOINT" : 44376.8295,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-125/",
+				"INC_CRC" : "FCBFA4085603F970",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98094023346178, 1.3877007684814384 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16331,
+				"NAME" : "Terminalia subspathulata King",
+				"DESCRIPTION" : "Common Name : Medang Salah. Found in Changi, Loyang Avenue near junction with Halton Road",
+				"HT" : "HT 2003-124",
+				"LANDYADDRESSPOINT" : 41070.92849999,
+				"LANDXADDRESSPOINT" : 44428.3983,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-124/",
+				"INC_CRC" : "7B03D34186C63F47",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81507399965913, 1.3155240000496808 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16332,
+				"NAME" : "Koompassia malaccensis Maing. ex Benth.",
+				"DESCRIPTION" : "Common Name : Kempas. Found in Singapore Botanic Gardens, LXA",
+				"HT" : "HT 2015-243",
+				"LANDYADDRESSPOINT" : 33089.48499999,
+				"LANDXADDRESSPOINT" : 25969.5544,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-243/",
+				"INC_CRC" : "5EA3E0E21902B513",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87089839960673, 1.409629970325075 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16333,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2007-161",
+				"LANDYADDRESSPOINT" : 43495.26989998,
+				"LANDXADDRESSPOINT" : 32182.1093,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-161/",
+				"INC_CRC" : "8EB02DDE4C054BC6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9436899997204, 1.412479999860716 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16334,
+				"NAME" : "Ficus crassiramea subsp. crassiramea (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : Collared Fig. Found in Pulau Ubin, along Ketam bike trail, near Pipit Hut",
+				"HT" : "HT 2013-205",
+				"LANDYADDRESSPOINT" : 43810.66959999,
+				"LANDXADDRESSPOINT" : 40282.7897,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-205/",
+				"INC_CRC" : "67216248DD08E43C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81629300022912, 1.3201491003868284 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16335,
+				"NAME" : "Terminalia catappa L.",
+				"DESCRIPTION" : "Common Name : Sea Almond. Found in Singapore Botanic Gardens, EG8 (future ethno-botany garden)",
+				"HT" : "HT 2017-290",
+				"LANDYADDRESSPOINT" : 33600.90389999,
+				"LANDXADDRESSPOINT" : 26105.2209,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-290/",
+				"INC_CRC" : "268B328212900BDF",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81732850031827, 1.3092051599333707 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16336,
+				"NAME" : "Dipterocarpus oblongifolius Blume",
+				"DESCRIPTION" : "Common Name : Neram. Found in ",
+				"HT" : "HT 2023-325",
+				"LANDYADDRESSPOINT" : 32390.77839999,
+				"LANDXADDRESSPOINT" : 26220.4541,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-325/",
+				"INC_CRC" : "54401F0787716497",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81399220026574, 1.314164399886352 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16337,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in Singapore Botanic Gardens, National Orchid Garden",
+				"HT" : "HT 2012-188",
+				"LANDYADDRESSPOINT" : 32939.14829999,
+				"LANDXADDRESSPOINT" : 25849.1594,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-188/",
+				"INC_CRC" : "691A8FC4289E6A43",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83659320019815, 1.2791008497729568 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16338,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in ",
+				"HT" : "HT 2003-101",
+				"LANDYADDRESSPOINT" : 29061.99359999,
+				"LANDXADDRESSPOINT" : 28364.4389,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-101/",
+				"INC_CRC" : "7A783CEF067F018F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81509743069269, 1.2730706314461682 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16339,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in Pender Road, within grounds of the Danish Seamen's Mission",
+				"HT" : "HT 2003-99",
+				"LANDYADDRESSPOINT" : 28395.21019999,
+				"LANDXADDRESSPOINT" : 25972.1283,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-99/",
+				"INC_CRC" : "BB98F847179BCDFF",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83837711321722, 1.2741992828088475 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16340,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Everton Road, top of the slope opposite Block 10 multi-storey carpark",
+				"HT" : "HT 2005-145",
+				"LANDYADDRESSPOINT" : 28520.00399999,
+				"LANDXADDRESSPOINT" : 28562.9751,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-145/",
+				"INC_CRC" : "C57A083C78861871",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83846070111103, 1.2736370814368971 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16341,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Top of the slope at junction of Spottiswoode Park Road and\nEverton Road",
+				"HT" : "HT 2003-107",
+				"LANDYADDRESSPOINT" : 28457.83869999,
+				"LANDXADDRESSPOINT" : 28572.2779,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-107/",
+				"INC_CRC" : "1608AD58D189E6AB",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98545489959407, 1.4080100300938008 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16342,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in Pulau Ubin, Jalan Durian after Pekakak Hut, former Kampong Melayu",
+				"HT" : "HT 2003-37",
+				"LANDYADDRESSPOINT" : 43316.66359998,
+				"LANDXADDRESSPOINT" : 44930.6785,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-37/",
+				"INC_CRC" : "F6017E6AE3B97EE3",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.68368299971388, 1.342378260167374 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16367,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in ",
+				"HT" : "HT 2003-79",
+				"LANDYADDRESSPOINT" : 36059.39349999,
+				"LANDXADDRESSPOINT" : 11347.1654,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-79/",
+				"INC_CRC" : "9F59E09BD8679172",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7877080001521, 1.3371922501590365 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16368,
+				"NAME" : "Mangifera caesia Jack",
+				"DESCRIPTION" : "Common Name : Binjai. Found in ",
+				"HT" : "HT 2003-86",
+				"LANDYADDRESSPOINT" : 35485.48869999,
+				"LANDXADDRESSPOINT" : 22924.0265,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-86/",
+				"INC_CRC" : "14D0BE1123477E17",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8157435995575, 1.3240826403107302 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16369,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in ",
+				"HT" : "HT 2003-106",
+				"LANDYADDRESSPOINT" : 34035.85499999,
+				"LANDXADDRESSPOINT" : 26044.0811,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-106/",
+				"INC_CRC" : "B13558DA0381AA66",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84825210024556, 1.2180452595822984 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16370,
+				"NAME" : "Sloetia elongata (Miq.) Koord.",
+				"DESCRIPTION" : "Common Name : Tempinis. Found in ",
+				"HT" : "HT 2003-117",
+				"LANDYADDRESSPOINT" : 22310.78809999,
+				"LANDXADDRESSPOINT" : 29662.0188,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-117/",
+				"INC_CRC" : "C53F79A46F659EC8",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81566159986099, 1.2541510099420572 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16371,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in ",
+				"HT" : "HT 2005-130",
+				"LANDYADDRESSPOINT" : 26303.17599999,
+				"LANDXADDRESSPOINT" : 26034.9017,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-130/",
+				"INC_CRC" : "C4E4676680B1565A",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8312820001947, 1.2486355297346814 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16372,
+				"NAME" : "Litsea elliptica Blume",
+				"DESCRIPTION" : "Common Name : Medang. Found in ",
+				"HT" : "HT 2005-139",
+				"LANDYADDRESSPOINT" : 25693.29629999,
+				"LANDXADDRESSPOINT" : 27773.3425,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-139/",
+				"INC_CRC" : "6A7740BBDFED5E4A",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84782000037521, 1.3248500003063164 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16373,
+				"NAME" : "Peltophorum pterocarpum (DC.) Backer ex K.Heyne",
+				"DESCRIPTION" : "Common Name : Yellow Flame. Found in ",
+				"HT" : "HT 2005-142",
+				"LANDYADDRESSPOINT" : 34120.70349999,
+				"LANDXADDRESSPOINT" : 29613.8622,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-142/",
+				"INC_CRC" : "2CAEEEB69C4E4930",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86241999983065, 1.4148399995822094 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16374,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in ",
+				"HT" : "HT 2005-146",
+				"LANDYADDRESSPOINT" : 44071.35519999,
+				"LANDXADDRESSPOINT" : 31238.5745,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-146/",
+				"INC_CRC" : "46B63011F9396A56",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86221000031107, 1.4152300000771396 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16375,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in ",
+				"HT" : "HT 2005-149",
+				"LANDYADDRESSPOINT" : 44114.47919999,
+				"LANDXADDRESSPOINT" : 31215.204,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-149/",
+				"INC_CRC" : "FB4CE0B4A9ABAEE7",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79334000001215, 1.40470000030551 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16376,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in ",
+				"HT" : "HT 2007-152",
+				"LANDYADDRESSPOINT" : 42950.14309999,
+				"LANDXADDRESSPOINT" : 23550.9331,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-152/",
+				"INC_CRC" : "AB0DA760BA5D783F",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7939899998972, 1.4033699997268816 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16377,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in ",
+				"HT" : "HT 2007-153",
+				"LANDYADDRESSPOINT" : 42803.07709998,
+				"LANDXADDRESSPOINT" : 23623.2667,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-153/",
+				"INC_CRC" : "83A9C349171EB7FA",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82355369992071, 1.2501898201933825 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16378,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in ",
+				"HT" : "HT 2007-155",
+				"LANDYADDRESSPOINT" : 25865.16359999,
+				"LANDXADDRESSPOINT" : 26913.2356,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-155/",
+				"INC_CRC" : "CAD9F52DAEA22312",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7935364003064, 1.2845988897715968 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16379,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in ",
+				"HT" : "HT 2007-159",
+				"LANDYADDRESSPOINT" : 29669.97269999,
+				"LANDXADDRESSPOINT" : 23572.5733,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-159/",
+				"INC_CRC" : "34C276D84BAB7D89",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80192300040991, 1.3374018195898074 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16380,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Madras Thorn. Found in ",
+				"HT" : "HT 2008-164",
+				"LANDYADDRESSPOINT" : 35508.63699999,
+				"LANDXADDRESSPOINT" : 24506.0057,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-164/",
+				"INC_CRC" : "04C17969FAFC6D6A",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84801639960158, 1.3092773300462701 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16381,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in ",
+				"HT" : "HT 2008-169",
+				"LANDYADDRESSPOINT" : 32398.75769999,
+				"LANDXADDRESSPOINT" : 29635.7296,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-169/",
+				"INC_CRC" : "03852C8B93D8EABE",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82502970002251, 1.2881367695901618 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16382,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in ",
+				"HT" : "HT 2009-175",
+				"LANDYADDRESSPOINT" : 30061.14019999,
+				"LANDXADDRESSPOINT" : 27077.5178,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2009-175/",
+				"INC_CRC" : "4AA2460E590C0D0E",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78160000031146, 1.307439999816765 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16383,
+				"NAME" : "Ficus drupacea Thunb.",
+				"DESCRIPTION" : "Common Name : Brown Woolly Fig. Found in ",
+				"HT" : "HT 2010-177",
+				"LANDYADDRESSPOINT" : 32195.64969999,
+				"LANDXADDRESSPOINT" : 22244.2022,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-177/",
+				"INC_CRC" : "BEFD920ADBD019B1",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7818599998801, 1.3076399999511599 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16384,
+				"NAME" : "Ficus drupacea Thunb.",
+				"DESCRIPTION" : "Common Name : Brown Woolly Fig. Found in ",
+				"HT" : "HT 2010-178",
+				"LANDYADDRESSPOINT" : 32217.76409999,
+				"LANDXADDRESSPOINT" : 22273.1382,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-178/",
+				"INC_CRC" : "001546B6D60CBE0A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78159000016217, 1.3076700002709436 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16385,
+				"NAME" : "Ficus drupacea Thunb.",
+				"DESCRIPTION" : "Common Name : Brown Woolly Fig. Found in ",
+				"HT" : "HT 2010-179",
+				"LANDYADDRESSPOINT" : 32221.08199999,
+				"LANDXADDRESSPOINT" : 22243.0898,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-179/",
+				"INC_CRC" : "9B5C49D5ACAC9E4C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7815399996742, 1.3077100001739863 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16386,
+				"NAME" : "Ficus drupacea Thunb.",
+				"DESCRIPTION" : "Common Name : Brown Woolly Fig. Found in ",
+				"HT" : "HT 2010-180",
+				"LANDYADDRESSPOINT" : 32225.50509999,
+				"LANDXADDRESSPOINT" : 22237.5253,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-180/",
+				"INC_CRC" : "038A5A952F8D4B09",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84913999997384, 1.2964299998638276 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16387,
+				"NAME" : "Ficus elastica Roxb. ex Hornem.",
+				"DESCRIPTION" : "Common Name : Indian Rubber Tree. Found in ",
+				"HT" : "HT 2010-181",
+				"LANDYADDRESSPOINT" : 30978.16679999,
+				"LANDXADDRESSPOINT" : 29760.7847,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-181/",
+				"INC_CRC" : "3BB2EC2E0AD03AC2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84465000040046, 1.3339500000205333 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16388,
+				"NAME" : "Khaya nyasica",
+				"DESCRIPTION" : "Common Name : Red Mahogany. Found in ",
+				"HT" : "HT 2010-182",
+				"LANDYADDRESSPOINT" : 35126.93299999,
+				"LANDXADDRESSPOINT" : 29261.0685,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-182/",
+				"INC_CRC" : "2DA990AFCF21949E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86086800039594, 1.3242229997560317 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16389,
+				"NAME" : "Ficus religiosa L.",
+				"DESCRIPTION" : "Common Name : Bodhi Tree. Found in ",
+				"HT" : "HT 2014-225",
+				"LANDYADDRESSPOINT" : 34051.38529999,
+				"LANDXADDRESSPOINT" : 31065.9741,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-225/",
+				"INC_CRC" : "02B20C81BD8A4D43",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77211899970983, 1.3070099996746432 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16390,
+				"NAME" : "Margaritaria indica (Dalzell) Airy Shaw",
+				"DESCRIPTION" : "Common Name : 蓝子木. Found in ",
+				"HT" : "HT 2014-226",
+				"LANDYADDRESSPOINT" : 32148.12619999,
+				"LANDXADDRESSPOINT" : 21189.0533,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-226/",
+				"INC_CRC" : "3C2D3345F830B501",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84789199987263, 1.2207309996136468 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16391,
+				"NAME" : "Azadirachta indica A. Juss.",
+				"DESCRIPTION" : "Common Name : Neem Tree. Found in ",
+				"HT" : "HT 2019-300",
+				"LANDYADDRESSPOINT" : 22607.76299999,
+				"LANDXADDRESSPOINT" : 29621.94,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-300/",
+				"INC_CRC" : "57D6ABBE4A2B4E71",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.90924532238279, 1.30559347408252 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16573,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Madras Thorn. Found in Marine Parade Rd Park / Playground",
+				"HT" : "HT 2016-275",
+				"LANDYADDRESSPOINT" : 31991.53859999,
+				"LANDXADDRESSPOINT" : 36449.9493,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-275/",
+				"INC_CRC" : "91C7328DA2137B5C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84312920905718, 1.312076543713054 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16574,
+				"NAME" : "Chukrasia tabularis",
+				"DESCRIPTION" : "Common Name : Chittagong Wood. Found in Hooper Rd Playground, near House No 21A",
+				"HT" : "HT 2018-292",
+				"LANDYADDRESSPOINT" : 32708.27769999,
+				"LANDXADDRESSPOINT" : 29091.8299,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-292/",
+				"INC_CRC" : "190CAEF5EFFF0501",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84223832270179, 1.2770801377387486 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16575,
+				"NAME" : "Ficus elastica Roxb. ex Hornem.",
+				"DESCRIPTION" : "Common Name : Indian Rubber Tree. Found in Duxton Plain Park, near Pinnacle block 1D",
+				"HT" : "HT 2012-203",
+				"LANDYADDRESSPOINT" : 28838.55519999,
+				"LANDXADDRESSPOINT" : 28992.6963,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-203/",
+				"INC_CRC" : "81F0654C3B7C8EEA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82531999974084, 1.2492799996066344 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16392,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in ",
+				"HT" : "HT 2019-303",
+				"LANDYADDRESSPOINT" : 25764.55969999,
+				"LANDXADDRESSPOINT" : 27109.8124,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-303/",
+				"INC_CRC" : "B22D4CA804938E5C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78786000003946, 1.4026899998878621 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16393,
+				"NAME" : "Syzygium conglomeratum (Duthie) I.M.Turner",
+				"DESCRIPTION" : "Common Name : Selembat. Found in ",
+				"HT" : "HT 2020-314",
+				"LANDYADDRESSPOINT" : 42727.89849998,
+				"LANDXADDRESSPOINT" : 22941.0799,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-314/",
+				"INC_CRC" : "3E6440963D6D89AD",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97417619956771, 1.3893939002166713 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16394,
+				"NAME" : "Buchanania arborescens (Blume) Blume",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-45",
+				"LANDYADDRESSPOINT" : 41258.10109998,
+				"LANDXADDRESSPOINT" : 43675.6353,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-45/",
+				"INC_CRC" : "111E212DB7E6CA61",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98192990006983, 1.39176356997308 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16395,
+				"NAME" : "Ficus stricta (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-73",
+				"LANDYADDRESSPOINT" : 41520.18089999,
+				"LANDXADDRESSPOINT" : 44538.5075,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-73/",
+				"INC_CRC" : "391FB8E3C2C1EB11",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9818903997078, 1.3915500799606408 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16396,
+				"NAME" : "Ficus stricta (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-72",
+				"LANDYADDRESSPOINT" : 41496.57389998,
+				"LANDXADDRESSPOINT" : 44534.1131,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-72/",
+				"INC_CRC" : "6F614D938401E3CB",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81284000041377, 1.3700800002261864 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16397,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2022-320",
+				"LANDYADDRESSPOINT" : 39122.01079999,
+				"LANDXADDRESSPOINT" : 25720.9824,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2022-320/",
+				"INC_CRC" : "D65DDB21DFBFBE84",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97471679976982, 1.3901264899637913 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16398,
+				"NAME" : "Sloetia elongata (Miq.) Koord.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-116",
+				"LANDYADDRESSPOINT" : 41339.11099998,
+				"LANDXADDRESSPOINT" : 43735.7924,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-116/",
+				"INC_CRC" : "CDC4F3E37E4BE477",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81621999978051, 1.2566300004427746 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16399,
+				"NAME" : "Bhesa robusta (Roxb.) Ding Hou",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2023-324",
+				"LANDYADDRESSPOINT" : 26577.28949999,
+				"LANDXADDRESSPOINT" : 26097.0495,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-324/",
+				"INC_CRC" : "DE197B478DBD5AAF",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78020830012939, 1.4366331804296035 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16400,
+				"NAME" : "Hevea brasiliensis (Willd. ex A.Juss.) Müll.Arg.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2018-294",
+				"LANDYADDRESSPOINT" : 46481.18379999,
+				"LANDXADDRESSPOINT" : 22089.636,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-294/",
+				"INC_CRC" : "0BD847FD2AA7729D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84614599999121, 1.3241617401929757 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16401,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-110",
+				"LANDYADDRESSPOINT" : 34044.59819999,
+				"LANDXADDRESSPOINT" : 29427.5632,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-110/",
+				"INC_CRC" : "44F483A3229D13C8",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89244016375616, 1.3146806337341728 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16402,
+				"NAME" : "Khaya nyasica",
+				"DESCRIPTION" : "Common Name : Red Mahogany. Found in Guillemard Road Open Space",
+				"HT" : "HT 2001-15",
+				"LANDYADDRESSPOINT" : 32996.30029999,
+				"LANDXADDRESSPOINT" : 34579.665,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-15/",
+				"INC_CRC" : "44E46EC110DB7600",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.96641380010833, 1.4072977602861225 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16403,
+				"NAME" : "Durio zibethinus L.",
+				"DESCRIPTION" : "Common Name : Durian Kampong. Found in Pulau Ubin, in forested knoll off Jalan Batu Ubin behind cemetery grounds",
+				"HT" : "HT 2007-154",
+				"LANDYADDRESSPOINT" : 43237.77459998,
+				"LANDXADDRESSPOINT" : 42811.6666,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-154/",
+				"INC_CRC" : "213C7424CF990049",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94097767480835, 1.3082732206303382 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16404,
+				"NAME" : "Calophyllum inophyllum L.",
+				"DESCRIPTION" : "Common Name : Penaga Laut. Found in East Coast Park Area F, Bedok Jetty",
+				"HT" : "HT 2021-318",
+				"LANDYADDRESSPOINT" : 32287.98059999,
+				"LANDXADDRESSPOINT" : 39981.4596,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2021-318/",
+				"INC_CRC" : "E088C01353E016DB",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8131551999966, 1.310133689679882 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16405,
+				"NAME" : "Canarium vulgare Leenh.",
+				"DESCRIPTION" : "Common Name : Chinese Olive. Found in Singapore Botanic Gardens, Tyersall Learning Forest (Canarium Pond area)",
+				"HT" : "HT 2018-299",
+				"LANDYADDRESSPOINT" : 32493.45379999,
+				"LANDXADDRESSPOINT" : 25756.0057,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-299/",
+				"INC_CRC" : "FB5A1DB59F8216EA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83392599999284, 1.24821408002682 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16406,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in ",
+				"HT" : "HT 2003-40",
+				"LANDYADDRESSPOINT" : 25646.69449999,
+				"LANDXADDRESSPOINT" : 28067.6018,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-40/",
+				"INC_CRC" : "02514E20BD2F7488",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81710690021133, 1.2536813301152985 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16407,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu. Found in ",
+				"HT" : "HT 2003-58",
+				"LANDYADDRESSPOINT" : 26251.24019999,
+				"LANDXADDRESSPOINT" : 26195.7532,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-58/",
+				"INC_CRC" : "4B46188D0BE41149",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83514000035797, 1.2475400000379668 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16408,
+				"NAME" : "Bhesa robusta (Roxb.) Ding Hou",
+				"DESCRIPTION" : "Common Name : Red-Flowered Malayan Spindle Tree. Found in ",
+				"HT" : "HT 2003-44",
+				"LANDYADDRESSPOINT" : 25572.15829999,
+				"LANDXADDRESSPOINT" : 28202.7119,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-44/",
+				"INC_CRC" : "7D7A711EF523E6B6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82804129959679, 1.2475218302278561 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16409,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in ",
+				"HT" : "HT 2003-62",
+				"LANDYADDRESSPOINT" : 25570.14969999,
+				"LANDXADDRESSPOINT" : 27412.6742,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-62/",
+				"INC_CRC" : "04FB8EC7F77E7AF8",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82701089958819, 1.247516480428082 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16410,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in ",
+				"HT" : "HT 2003-67",
+				"LANDYADDRESSPOINT" : 25569.55839999,
+				"LANDXADDRESSPOINT" : 27297.9976,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-67/",
+				"INC_CRC" : "85821A9E377C3128",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82504000019247, 1.2522800003769978 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16411,
+				"NAME" : "Garcinia celebica L.",
+				"DESCRIPTION" : "Common Name : Seashore Mangosteen. Found in ",
+				"HT" : "HT 2003-81",
+				"LANDYADDRESSPOINT" : 26096.28429999,
+				"LANDXADDRESSPOINT" : 27078.6514,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-81/",
+				"INC_CRC" : "4F6BAA1D95515012",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83597000004035, 1.2483300002908932 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16412,
+				"NAME" : "Ficus vasculosa Wall. ex Miq.",
+				"DESCRIPTION" : "Common Name : White Fig. Found in ",
+				"HT" : "HT 2003-80",
+				"LANDYADDRESSPOINT" : 25659.51249999,
+				"LANDXADDRESSPOINT" : 28295.0852,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-80/",
+				"INC_CRC" : "9F631A730115937D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81725590005857, 1.255088910187319 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16413,
+				"NAME" : "Palaquium obovatum var. obovatum (Griff.) Engl.",
+				"DESCRIPTION" : "Common Name : Nyatoh Puteh. Found in ",
+				"HT" : "HT 2003-94",
+				"LANDYADDRESSPOINT" : 26406.88299999,
+				"LANDXADDRESSPOINT" : 26212.3368,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-94/",
+				"INC_CRC" : "867B18F56D10D670",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82248590024135, 1.2521853102948333 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16414,
+				"NAME" : "Parkia speciosa Hassk.",
+				"DESCRIPTION" : "Common Name : Petai. Found in ",
+				"HT" : "HT 2003-95",
+				"LANDYADDRESSPOINT" : 26085.81499999,
+				"LANDXADDRESSPOINT" : 26794.3977,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-95/",
+				"INC_CRC" : "D092901AC039B4DF",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82466089993362, 1.2504641198650523 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16415,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in ",
+				"HT" : "HT 2003-100",
+				"LANDYADDRESSPOINT" : 25895.49379999,
+				"LANDXADDRESSPOINT" : 27036.4595,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-100/",
+				"INC_CRC" : "B1991E13BA531FE1",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81797670001603, 1.254371499807816 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16416,
+				"NAME" : "Mimusops elengi L.",
+				"DESCRIPTION" : "Common Name : Tanjong Tree. Found in ",
+				"HT" : "HT 2003-93",
+				"LANDYADDRESSPOINT" : 26327.55499999,
+				"LANDXADDRESSPOINT" : 26292.5563,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-93/",
+				"INC_CRC" : "6CE7CC4671DF0435",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81760360038794, 1.2544854303961912 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16417,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in ",
+				"HT" : "HT 2003-120",
+				"LANDYADDRESSPOINT" : 26340.15309999,
+				"LANDXADDRESSPOINT" : 26251.033,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-120/",
+				"INC_CRC" : "C1B09A6B4ACF2960",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81775719958655, 1.254919340264453 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16418,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in ",
+				"HT" : "HT 2003-121",
+				"LANDYADDRESSPOINT" : 26388.13249999,
+				"LANDXADDRESSPOINT" : 26268.1278,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-121/",
+				"INC_CRC" : "25FD447DF283AF92",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81779519967661, 1.2548538300936287 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16419,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in ",
+				"HT" : "HT 2003-129",
+				"LANDYADDRESSPOINT" : 26380.88869999,
+				"LANDXADDRESSPOINT" : 26272.3569,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-129/",
+				"INC_CRC" : "BDFE669F4E5905E6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8106467997373, 1.257793049830093 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16420,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in ",
+				"HT" : "HT 2003-98",
+				"LANDYADDRESSPOINT" : 26705.89819999,
+				"LANDXADDRESSPOINT" : 25476.793,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-98/",
+				"INC_CRC" : "34C4286AFD53A6E0",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81790619978959, 1.2543430697694842 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16421,
+				"NAME" : "Vitex pinnata",
+				"DESCRIPTION" : "Common Name : Leban. Found in ",
+				"HT" : "HT 2003-126",
+				"LANDYADDRESSPOINT" : 26324.41139999,
+				"LANDXADDRESSPOINT" : 26284.7101,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-126/",
+				"INC_CRC" : "3EE4047460347ADC",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.96690000017233, 1.4165200002438063 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16422,
+				"NAME" : "Ficus stricta (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : . Found in Pulau Ubin, roadside, right side of Jalan Noordin toward NPCC campsite, along fence",
+				"HT" : "HT 2013-206",
+				"LANDYADDRESSPOINT" : 44257.52919999,
+				"LANDXADDRESSPOINT" : 42865.7155,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-206/",
+				"INC_CRC" : "981DA77C7D8F350D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84182399923675, 1.3031076803399602 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16423,
+				"NAME" : "Mangifera caesia Jack",
+				"DESCRIPTION" : "Common Name : Binjai. Found in ",
+				"HT" : "HT 2003-87",
+				"LANDYADDRESSPOINT" : 31716.54639999,
+				"LANDXADDRESSPOINT" : 28946.5758,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-87/",
+				"INC_CRC" : "357BDC99C580B5BA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81624739993718, 1.3111186401203883 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16424,
+				"NAME" : "Terminalia subspathulata King",
+				"DESCRIPTION" : "Common Name : Jelawai Jaha. Found in Singapore Botanic Gardens, at Lower Ring Road and Liane Road junction",
+				"HT" : "HT 2001-25",
+				"LANDYADDRESSPOINT" : 32602.36199999,
+				"LANDXADDRESSPOINT" : 26100.1392,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-25/",
+				"INC_CRC" : "3150CE8A4B548C01",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81689390008106, 1.3110444097010443 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16425,
+				"NAME" : "Rubroshorea pauciflora (King) P.S.Ashton & J.Heck.",
+				"DESCRIPTION" : "Common Name : Nemesu. Found in Singapore Botanic Gardens, Rainforest",
+				"HT" : "HT 2015-245",
+				"LANDYADDRESSPOINT" : 32594.15349999,
+				"LANDXADDRESSPOINT" : 26172.0885,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-245/",
+				"INC_CRC" : "6C077522EEBFFE65",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8136430002101, 1.3131524004359567 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16426,
+				"NAME" : "Sterculia foetida L.",
+				"DESCRIPTION" : "Common Name : Hazel Sterculia. Found in Singapore Botanic Gardens, National Orchid Garden Nursery",
+				"HT" : "HT 2019-307",
+				"LANDYADDRESSPOINT" : 32827.24689999,
+				"LANDXADDRESSPOINT" : 25810.2959,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-307/",
+				"INC_CRC" : "072B7968EAF56E3E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8153741274002, 1.273088849119342 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16427,
+				"NAME" : "Parkia timoriana (DC.) Merr.",
+				"DESCRIPTION" : "Common Name : Petai Kerayong. Found in ",
+				"HT" : "HT 2005-141",
+				"LANDYADDRESSPOINT" : 28397.22439999,
+				"LANDXADDRESSPOINT" : 26002.9225,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-141/",
+				"INC_CRC" : "5CDD31F72A543D51",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8531549781121, 1.2895958530587948 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16428,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-259",
+				"LANDYADDRESSPOINT" : 30222.48519999,
+				"LANDXADDRESSPOINT" : 30207.6223,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-259/",
+				"INC_CRC" : "B5CAEF20E73ED2C7",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85342833040977, 1.2901509798720874 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16429,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Connaught Drive",
+				"HT" : "HT 2015-255",
+				"LANDYADDRESSPOINT" : 30283.86849999,
+				"LANDXADDRESSPOINT" : 30238.0436,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-255/",
+				"INC_CRC" : "2EE3CEC82F085296",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85325051703295, 1.2897910675943385 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16430,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Connaught Drive",
+				"HT" : "HT 2015-257",
+				"LANDYADDRESSPOINT" : 30244.07109999,
+				"LANDXADDRESSPOINT" : 30218.2548,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-257/",
+				"INC_CRC" : "D3A001B958A4F827",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85319390708689, 1.2896696046090552 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16431,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Connaught Drive",
+				"HT" : "HT 2015-258",
+				"LANDYADDRESSPOINT" : 30230.64029999,
+				"LANDXADDRESSPOINT" : 30211.9547,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-258/",
+				"INC_CRC" : "DA45AF545864DE4D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85338749916318, 1.2900714413105456 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16432,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-256",
+				"LANDYADDRESSPOINT" : 30275.07349999,
+				"LANDXADDRESSPOINT" : 30233.4995,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-256/",
+				"INC_CRC" : "01D303B676CCC1C9",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78688410018778, 1.3456004296414745 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16433,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in ",
+				"HT" : "HT 2024-328",
+				"LANDYADDRESSPOINT" : 36415.22419998,
+				"LANDXADDRESSPOINT" : 22832.3528,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2024-328/",
+				"INC_CRC" : "55D729FFAD683F9E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81705889994653, 1.3098950401351286 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16434,
+				"NAME" : "Adenanthera pavonina L.",
+				"DESCRIPTION" : "Common Name : Saga. Found in Singapore Botanic Gardens, near Lady on a Hammock sculpture",
+				"HT" : "HT 2001-19",
+				"LANDYADDRESSPOINT" : 32467.06199999,
+				"LANDXADDRESSPOINT" : 26190.4506,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-19/",
+				"INC_CRC" : "803EDB7AD58E1016",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97972732517498, 1.3909350840513908 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16435,
+				"NAME" : "Richetia gibbosa (Brandis) P.S.Ashton & J.Heck.",
+				"DESCRIPTION" : "Common Name : Damar Hitam Gajah. Found in Changi, Netheravon Road near Bus Stop B06",
+				"HT" : "HT 2003-113",
+				"LANDYADDRESSPOINT" : 41428.55549999,
+				"LANDXADDRESSPOINT" : 44293.3947,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-113/",
+				"INC_CRC" : "E9F18856D0263530",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87007069967888, 1.335220070176094 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16436,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Sena. Found in Upper Serangoon Road, near Woodleigh Park",
+				"HT" : "HT 2001-03",
+				"LANDYADDRESSPOINT" : 35267.39849999,
+				"LANDXADDRESSPOINT" : 32090.1242,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-03/",
+				"INC_CRC" : "85E941540154BA08",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81744410029768, 1.3084991502798224 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16437,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Singapore Botanic Gardens, beside Holttum Hall",
+				"HT" : "HT 2008-171",
+				"LANDYADDRESSPOINT" : 32312.71139999,
+				"LANDXADDRESSPOINT" : 26233.3188,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-171/",
+				"INC_CRC" : "DC159569ED340F77",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84698641226147, 1.2916594771952372 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16438,
+				"NAME" : "Artocarpus elasticus Reinw. ex Blume",
+				"DESCRIPTION" : "Common Name : Getah Terup. Found in Fort Canning Park, near Raffles Terrace",
+				"HT" : "HT 2015-235",
+				"LANDYADDRESSPOINT" : 30450.66559999,
+				"LANDXADDRESSPOINT" : 29521.1122,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-235/",
+				"INC_CRC" : "C9349C80A7DA4E78",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87035400092667, 1.4053109726839357 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16439,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu Hutan. Found in Maida Vale, in front of House No. 13 (Seletar Aerospace Park)",
+				"HT" : "HT 2003-55",
+				"LANDYADDRESSPOINT" : 43017.69589999,
+				"LANDXADDRESSPOINT" : 32121.5329,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-55/",
+				"INC_CRC" : "D2645C86352F5AF2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76189009284826, 1.430931755774275 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16440,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in Woodlands Road, in front of Woodlands Fire Station",
+				"HT" : "HT 2003-103",
+				"LANDYADDRESSPOINT" : 45850.80399998,
+				"LANDXADDRESSPOINT" : 20051.0783,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-103/",
+				"INC_CRC" : "85469DFED780F7DA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84753221490122, 1.2939860259547296 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16441,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Fort Canning Park, near Bond Terrace",
+				"HT" : "HT 2001-08",
+				"LANDYADDRESSPOINT" : 30707.92369999,
+				"LANDXADDRESSPOINT" : 29581.8539,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-08/",
+				"INC_CRC" : "AA98D31B336C28CD",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84579715439655, 1.293743666261668 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16442,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Madras Thorn. Found in Fort Canning Park, along path beside Service Reservoir",
+				"HT" : "HT 2001-07",
+				"LANDYADDRESSPOINT" : 30681.12379999,
+				"LANDXADDRESSPOINT" : 29388.7569,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-07/",
+				"INC_CRC" : "71AE6443CBC22AE6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84504626310733, 1.2951692653513922 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16443,
+				"NAME" : "Enterolobium cyclocarpum",
+				"DESCRIPTION" : "Common Name : Earpod Tree. Found in Fort Canning Park, along path behind the Fort Wall and The Legends",
+				"HT" : "HT 2001-11",
+				"LANDYADDRESSPOINT" : 30838.75879999,
+				"LANDXADDRESSPOINT" : 29305.1885,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-11/",
+				"INC_CRC" : "3E4FC9B7905E9B95",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82196780591838, 1.2698287406029847 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16444,
+				"NAME" : "Parkia timoriana (DC.) Merr.",
+				"DESCRIPTION" : "Common Name : Petai Kerayong. Found in Mount Faber, on slope near Marina Deck",
+				"HT" : "HT 2001-17",
+				"LANDYADDRESSPOINT" : 28036.73429999,
+				"LANDXADDRESSPOINT" : 26736.7459,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-17/",
+				"INC_CRC" : "71CE0521EE7AC167",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83928434498421, 1.2846226285631308 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16445,
+				"NAME" : "Ficus religiosa L.",
+				"DESCRIPTION" : "Common Name : Bodhi Tree. Found in Pearl's Hill City Park hilltop, near Service Reservoir gate",
+				"HT" : "HT 2001-18",
+				"LANDYADDRESSPOINT" : 29672.56389999,
+				"LANDXADDRESSPOINT" : 28663.9402,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-18/",
+				"INC_CRC" : "35327501889D5C4F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94627320564597, 1.3321201992419225 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16446,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in Junction of Bedok Rd and Upper Changi Rd junction, East Village Car-park (former Changi Complex)",
+				"HT" : "HT 2008-168",
+				"LANDYADDRESSPOINT" : 34924.88809999,
+				"LANDXADDRESSPOINT" : 40570.6841,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-168/",
+				"INC_CRC" : "67C1C195A03C8E49",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83098318992965, 1.3324425126601718 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16447,
+				"NAME" : "Ficus kurzii King",
+				"DESCRIPTION" : "Common Name : Burmese Banyan. Found in No. 162 Mount Pleasant Road, gateway",
+				"HT" : "HT 2009-174",
+				"LANDYADDRESSPOINT" : 34960.23999999,
+				"LANDXADDRESSPOINT" : 27740.0955,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2009-174/",
+				"INC_CRC" : "720DB4C409702E33",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81649429995709, 1.3086444998704876 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16448,
+				"NAME" : "Pseudalbizzia niopoides var. niopoides (Spruce ex Benth.) E.J.M.Koenen & Duno",
+				"DESCRIPTION" : "Common Name : Kungkur. Found in Singapore Botanic Gardens Lawn E",
+				"HT" : "HT 2012-186",
+				"LANDYADDRESSPOINT" : 32328.78409999,
+				"LANDXADDRESSPOINT" : 26127.615,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-186/",
+				"INC_CRC" : "07F36D707B1843A2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81358529982337, 1.3115513001235672 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16449,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in Singapore Botanic Gardens, Burkill Drive Way",
+				"HT" : "HT 2012-187",
+				"LANDYADDRESSPOINT" : 32650.20549999,
+				"LANDXADDRESSPOINT" : 25803.873,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-187/",
+				"INC_CRC" : "16667DD757236195",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81609369987719, 1.30896733995506 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16450,
+				"NAME" : "Alstonia pneumatophora Backer ex den Berger",
+				"DESCRIPTION" : "Common Name : Marsh Pulai. Found in Singapore Botanic Gardens, Lawn H",
+				"HT" : "HT 2010-183",
+				"LANDYADDRESSPOINT" : 32364.48239999,
+				"LANDXADDRESSPOINT" : 26083.0322,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-183/",
+				"INC_CRC" : "C6D95E49F98CF2DA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81567329980443, 1.3074169402913582 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16451,
+				"NAME" : "Adinobotrys atropurpureus (Wall.) Dunn",
+				"DESCRIPTION" : "Common Name : Tulang Daing. Found in Singapore Botanic Gardens, behind Swan Lake",
+				"HT" : "HT 2001-22",
+				"LANDYADDRESSPOINT" : 32193.04749999,
+				"LANDXADDRESSPOINT" : 26036.2444,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-22/",
+				"INC_CRC" : "CB45E639CDD5DFE4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81603769993924, 1.3089266702866167 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16452,
+				"NAME" : "Dacrycarpus imbricatus (Blume) de Laub.",
+				"DESCRIPTION" : "Common Name : Jamuju. Found in Singapore Botanic Gardens, Lawn H beside HT Alstonia pneumatophora",
+				"HT" : "HT 2012-191",
+				"LANDYADDRESSPOINT" : 32359.98539999,
+				"LANDXADDRESSPOINT" : 26076.7999,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-191/",
+				"INC_CRC" : "B1C9174FA1898A0D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81680159976389, 1.3079625602954876 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16453,
+				"NAME" : "Dryobalanops aromatica C.F. Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapur. Found in Singapore Botanic Gardens, Lawn E",
+				"HT" : "HT 2012-192",
+				"LANDYADDRESSPOINT" : 32253.37849999,
+				"LANDXADDRESSPOINT" : 26161.8141,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-192/",
+				"INC_CRC" : "0148BD1ED15B7082",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81606740001656, 1.3092672904116023 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16454,
+				"NAME" : "Dryobalanops aromatica C.F. Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapur. Found in Singapore Botanic Gardens, Lawn H",
+				"HT" : "HT 2012-194",
+				"LANDYADDRESSPOINT" : 32397.64939999,
+				"LANDXADDRESSPOINT" : 26080.1055,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-194/",
+				"INC_CRC" : "5F50E57B58EC93B6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81679079989188, 1.3085458401886083 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16455,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu. Found in Singapore Botanic Gardens, at Lawn E",
+				"HT" : "HT 2001-26",
+				"LANDYADDRESSPOINT" : 32317.87459999,
+				"LANDXADDRESSPOINT" : 26160.6126,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-26/",
+				"INC_CRC" : "7C6B7D63312338A4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81729350010451, 1.3203219004146434 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16456,
+				"NAME" : "Inocarpus fagifer",
+				"DESCRIPTION" : "Common Name : Tahiti Chestnut. Found in Singapore Botanic Gardens, behind Jacob Ballas Children's Garden Carpark",
+				"HT" : "HT 2005-138",
+				"LANDYADDRESSPOINT" : 33620.01049999,
+				"LANDXADDRESSPOINT" : 26216.5668,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-138/",
+				"INC_CRC" : "82FAD79536CB18C8",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81642760000959, 1.3080818498234739 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16457,
+				"NAME" : "Lecythis pisonis Cambess",
+				"DESCRIPTION" : "Common Name : Monkey Pot Tree. Found in Singapore Botanic Gardens, Lawn E.",
+				"HT" : "HT 2011-185",
+				"LANDYADDRESSPOINT" : 32266.56919999,
+				"LANDXADDRESSPOINT" : 26120.1915,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2011-185/",
+				"INC_CRC" : "196208318CD4C531",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8177569004346, 1.3165825500500226 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16458,
+				"NAME" : "Palaquium obovatum var. obovatum (Griff.) Engl.",
+				"DESCRIPTION" : "Common Name : Nyatoh Puteh. Found in Singapore Botanic Gardens, behind Raffles Building",
+				"HT" : "HT 2012-198",
+				"LANDYADDRESSPOINT" : 33206.53199999,
+				"LANDXADDRESSPOINT" : 26268.1361,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-198/",
+				"INC_CRC" : "9295810EB002611C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81678700011673, 1.3075574102352676 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16459,
+				"NAME" : "Podocarpus neriifolius D. Don",
+				"DESCRIPTION" : "Common Name : Mountain Teak. Found in Singapore Botanic Gardens, Lawn B",
+				"HT" : "HT 2012-201",
+				"LANDYADDRESSPOINT" : 32208.57909999,
+				"LANDXADDRESSPOINT" : 26160.189,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-201/",
+				"INC_CRC" : "D4F1F80F6DBEC3BC",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81533369980711, 1.309339220195207 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16460,
+				"NAME" : "Alangium ridleyi King",
+				"DESCRIPTION" : "Common Name : Mentulang Daun Lebar. Found in Singapore Botanic Gardens Lawn H",
+				"HT" : "HT 2013-210",
+				"LANDYADDRESSPOINT" : 32405.60359999,
+				"LANDXADDRESSPOINT" : 25998.4516,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-210/",
+				"INC_CRC" : "D4E7191CEFE21ACA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81564499999521, 1.3096052195940322 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16461,
+				"NAME" : "Antidesma bunius",
+				"DESCRIPTION" : "Common Name : Chinese Laurel. Found in Singapore Botanic Gardens Lawn H",
+				"HT" : "HT 2013-211",
+				"LANDYADDRESSPOINT" : 32435.01619999,
+				"LANDXADDRESSPOINT" : 26033.0966,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-211/",
+				"INC_CRC" : "634621DFC80A009A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81589410028127, 1.3095745995620947 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16462,
+				"NAME" : "Kigelia africana (Lam.) Benth.",
+				"DESCRIPTION" : "Common Name : Sausage Tree. Found in Singapore Botanic Gardens, Lawn H",
+				"HT" : "HT 2013-213",
+				"LANDYADDRESSPOINT" : 32431.63019999,
+				"LANDXADDRESSPOINT" : 26060.8191,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-213/",
+				"INC_CRC" : "C7C47B2B2604610E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81557509987493, 1.3101505699950615 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16463,
+				"NAME" : "Lecythis pisonis Cambess",
+				"DESCRIPTION" : "Common Name : Monkey Pot Tree. Found in Singapore Botanic Gardens, Lawn H",
+				"HT" : "HT 2013-214",
+				"LANDYADDRESSPOINT" : 32495.31829999,
+				"LANDXADDRESSPOINT" : 26025.3178,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-214/",
+				"INC_CRC" : "2E74E6B218E4B29E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81561530013687, 1.310008800264483 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16464,
+				"NAME" : "Lecythis pisonis Cambess",
+				"DESCRIPTION" : "Common Name : Monkey Pot Tree. Found in Singapore Botanic Gardens, Lawn H (with signboard)",
+				"HT" : "HT 2013-215",
+				"LANDYADDRESSPOINT" : 32479.64209999,
+				"LANDXADDRESSPOINT" : 26029.7916,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-215/",
+				"INC_CRC" : "C478747B15615B5C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81760839955957, 1.307093739619004 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16465,
+				"NAME" : "Anthoshorea roxburghii (G.Don) P.S.Ashton & J.Heck.",
+				"DESCRIPTION" : "Common Name : Temak. Found in Singapore Botanic Gardens, Lawn B",
+				"HT" : "HT 2013-218",
+				"LANDYADDRESSPOINT" : 32157.30819999,
+				"LANDXADDRESSPOINT" : 26251.6028,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-218/",
+				"INC_CRC" : "52B5539AD1976CBE",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81713489989806, 1.3071212102862144 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16466,
+				"NAME" : "Stereospermum fimbriatum",
+				"DESCRIPTION" : "Common Name : Snake Tree. Found in Singapore Botanic Gardens, Lawn B",
+				"HT" : "HT 2013-219",
+				"LANDYADDRESSPOINT" : 32160.34609999,
+				"LANDXADDRESSPOINT" : 26198.9067,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-219/",
+				"INC_CRC" : "01086A5B976D821A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84577389041614, 1.2939673049455178 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16467,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Fort Canning Park",
+				"HT" : "HT 2015-236",
+				"LANDYADDRESSPOINT" : 30705.85259999,
+				"LANDXADDRESSPOINT" : 29386.1677,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-236/",
+				"INC_CRC" : "7E81A1851A87FE04",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8157571000797, 1.3098797701331744 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16468,
+				"NAME" : "Pangium edule",
+				"DESCRIPTION" : "Common Name : Kepayang. Found in Singapore Botanic Gardens, Lawn H",
+				"HT" : "HT 2014-232",
+				"LANDYADDRESSPOINT" : 32465.37449999,
+				"LANDXADDRESSPOINT" : 26045.5725,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-232/",
+				"INC_CRC" : "4B857EC8E8C75712",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81541689956275, 1.3110432202121434 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16469,
+				"NAME" : "Couroupita guianensis Aubl.",
+				"DESCRIPTION" : "Common Name : Cannon Ball Tree. Found in Singapore Botanic Gardens, Ginger Gardens, behind waterfall",
+				"HT" : "HT 2014-230",
+				"LANDYADDRESSPOINT" : 32594.02309999,
+				"LANDXADDRESSPOINT" : 26007.7123,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-230/",
+				"INC_CRC" : "DD4B214A9B8B7534",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81524200021961, 1.311598999875466 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16470,
+				"NAME" : "Cola gigantea A.Chev.",
+				"DESCRIPTION" : "Common Name : Giant Cola. Found in Singapore Botanic Gardens, Orchid Plaza",
+				"HT" : "HT 2014-229",
+				"LANDYADDRESSPOINT" : 32655.47849999,
+				"LANDXADDRESSPOINT" : 25988.2481,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-229/",
+				"INC_CRC" : "8387D5D8B2734B45",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89224975187625, 1.369237696118561 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16471,
+				"NAME" : "Mangifera caesia Jack",
+				"DESCRIPTION" : "Common Name : Binjai. Found in Jalan Naung, behind House No. 70",
+				"HT" : "HT 2003-88",
+				"LANDYADDRESSPOINT" : 39028.94389999,
+				"LANDXADDRESSPOINT" : 34558.3287,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-88/",
+				"INC_CRC" : "C8B277410EE2E12C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81575689970828, 1.3097500996095264 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16472,
+				"NAME" : "Mangifera pentandra Hook.f.",
+				"DESCRIPTION" : "Common Name : Pauh Damar. Found in Singapore Botanic Gardens, Lawn F",
+				"HT" : "HT 2015-240",
+				"LANDYADDRESSPOINT" : 32451.03619999,
+				"LANDXADDRESSPOINT" : 26045.5501,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-240/",
+				"INC_CRC" : "3DE0DC49066D737C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81480149980547, 1.311504429931504 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16473,
+				"NAME" : "Swietenia mahagoni (L.) Jacq.",
+				"DESCRIPTION" : "Common Name : West Indian Mahogany. Found in Singapore Botanic Gardens, Lawn R",
+				"HT" : "HT 2015-241",
+				"LANDYADDRESSPOINT" : 32645.02179999,
+				"LANDXADDRESSPOINT" : 25939.2245,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-241/",
+				"INC_CRC" : "3C280D3CA84D5AA7",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81544680032707, 1.3199110701618602 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16474,
+				"NAME" : "Nauclea orientalis",
+				"DESCRIPTION" : "Common Name : Bangkal. Found in Singapore Botanic Gardens, EG14",
+				"HT" : "HT 2015-247",
+				"LANDYADDRESSPOINT" : 33574.58439999,
+				"LANDXADDRESSPOINT" : 26011.047,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-247/",
+				"INC_CRC" : "A140AD2951D9C8B9",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81575680021513, 1.318712410335613 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16475,
+				"NAME" : "Myristica fragrans Houtt.",
+				"DESCRIPTION" : "Common Name : Nutmeg. Found in Singapore Botanic Gardens - LXJ - Central Core",
+				"HT" : "HT 2015-272",
+				"LANDYADDRESSPOINT" : 33442.04249999,
+				"LANDXADDRESSPOINT" : 26045.546,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-272/",
+				"INC_CRC" : "CD02B61DF7C0CED5",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97346839981404, 1.403483790422677 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16476,
+				"NAME" : "Ficus stricta (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : . Found in Pulau Ubin, at granite outcrop near Police Post",
+				"HT" : "HT 2003-71",
+				"LANDYADDRESSPOINT" : 42816.08979999,
+				"LANDXADDRESSPOINT" : 43596.7733,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-71/",
+				"INC_CRC" : "4B06524A42AA2180",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79811559775197, 1.280734403331559 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16477,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Angsana. Found in Junction of Canterbury Road and Berkshire Road, on sloping ground, Alexandra Park",
+				"HT" : "HT 2007-158",
+				"LANDYADDRESSPOINT" : 29242.65019999,
+				"LANDXADDRESSPOINT" : 24082.1942,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-158/",
+				"INC_CRC" : "CDD02B3F5012725C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98005838179861, 1.3875396321630016 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16478,
+				"NAME" : "Dipterocarpus sublamellatus Foxw.",
+				"DESCRIPTION" : "Common Name : Keruing Kerut. Found in Changi, Cranwell Road near junction with Loyang Avenue",
+				"HT" : "HT 2003-49",
+				"LANDYADDRESSPOINT" : 41053.10469998,
+				"LANDXADDRESSPOINT" : 44330.2604,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-49/",
+				"INC_CRC" : "B159CFB1FFBC9BD2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94616059858267, 1.32583918573171 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16479,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in Bedok Rise S/L, near fence; footpath",
+				"HT" : "HT 2016-284",
+				"LANDYADDRESSPOINT" : 34230.36389999,
+				"LANDXADDRESSPOINT" : 40558.1838,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-284/",
+				"INC_CRC" : "C50B3810951C91D6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8174046997635, 1.310508330053317 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16480,
+				"NAME" : "Koompassia malaccensis Maing. ex Benth.",
+				"DESCRIPTION" : "Common Name : Kempas. Found in Singapore Botanic Gardens, nr Botany Ctr, Lawn O",
+				"HT" : "HT 2016-280",
+				"LANDYADDRESSPOINT" : 32534.87619999,
+				"LANDXADDRESSPOINT" : 26228.9353,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-280/",
+				"INC_CRC" : "14C2E1F5B0567A60",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81593580023868, 1.3142396999146628 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16481,
+				"NAME" : "Adina eurhyncha (Miq.) Å.Krüger & Löfstrand",
+				"DESCRIPTION" : "Common Name : . Found in Singapore Botanic Gardens, Rainforest near NParks HQ",
+				"HT" : "HT 2016-281",
+				"LANDYADDRESSPOINT" : 32947.47299999,
+				"LANDXADDRESSPOINT" : 26065.4635,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-281/",
+				"INC_CRC" : "F3F44C50B2D04FDE",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81541180029046, 1.3081345798532182 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16482,
+				"NAME" : "Lagerstroemia loudonii Teijsm. & Binn.",
+				"DESCRIPTION" : "Common Name : Thai Bungor. Found in ",
+				"HT" : "HT 2023-326",
+				"LANDYADDRESSPOINT" : 32272.40059999,
+				"LANDXADDRESSPOINT" : 26007.1425,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-326/",
+				"INC_CRC" : "2F0B84275496BA0C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81569209959095, 1.3191540002678532 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16483,
+				"NAME" : "Gnetum gnemon L.",
+				"DESCRIPTION" : "Common Name : Belinjau. Found in ",
+				"HT" : "HT 2017-291",
+				"LANDYADDRESSPOINT" : 33490.87129999,
+				"LANDXADDRESSPOINT" : 26038.3458,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-291/",
+				"INC_CRC" : "131D4D0EDD55F175",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.75648119221043, 1.4295435101621403 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16484,
+				"NAME" : "Mangifera indica L.",
+				"DESCRIPTION" : "Common Name : Mango. Found in Kranji Close/Kranji Road State Land (opposite junction)\n",
+				"HT" : "HT 2020-312",
+				"LANDYADDRESSPOINT" : 45697.31809998,
+				"LANDXADDRESSPOINT" : 19449.1431,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-312/",
+				"INC_CRC" : "5BF86FDFE806DFE4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81034599961141, 1.3142434799015315 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16485,
+				"NAME" : "Adenanthera malayana subsp. malayana Kosterm.",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2023-323",
+				"LANDYADDRESSPOINT" : 32947.89599999,
+				"LANDXADDRESSPOINT" : 25443.3723,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-323/",
+				"INC_CRC" : "F463A39FA1699754",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8162205997852, 1.31693305989331 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16486,
+				"NAME" : "Palaquium obovatum var. obovatum (Griff.) Engl.",
+				"DESCRIPTION" : "Common Name : Nyatoh Puteh. Found in Singapore Botanic Gardens, along Evolution Garden Walk",
+				"HT" : "HT 2013-216",
+				"LANDYADDRESSPOINT" : 33245.29069999,
+				"LANDXADDRESSPOINT" : 26097.161,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-216/",
+				"INC_CRC" : "DD560E4735A2A33B",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97585110019298, 1.391298060319167 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16487,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-65",
+				"LANDYADDRESSPOINT" : 41468.66529999,
+				"LANDXADDRESSPOINT" : 43862.0178,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-65/",
+				"INC_CRC" : "A0366DAD8FC44094",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8480095921025, 1.3043065725825542 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16488,
+				"NAME" : "Libidibia ferrea (Mart. ex Tul.) L. P. Queiroz",
+				"DESCRIPTION" : "Common Name : Brazilian Ironwood. Found in Mount Emily Park",
+				"HT" : "HT 2018-298",
+				"LANDYADDRESSPOINT" : 31849.11689999,
+				"LANDXADDRESSPOINT" : 29634.9752,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-298/",
+				"INC_CRC" : "B428D7E97B05BBBE",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83120733190509, 1.282572602160149 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16489,
+				"NAME" : "Mangifera indica L.",
+				"DESCRIPTION" : "Common Name : Mango. Found in Chay Yan St State Land",
+				"HT" : "HT 2016-274",
+				"LANDYADDRESSPOINT" : 29445.88189999,
+				"LANDXADDRESSPOINT" : 27765.0355,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-274/",
+				"INC_CRC" : "64FD0D89ABB65569",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89246122929704, 1.3147544935618207 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16490,
+				"NAME" : "Khaya nyasica",
+				"DESCRIPTION" : "Common Name : East African Mahogany. Found in Guillemard Road Open Space",
+				"HT" : "HT 2001-14",
+				"LANDYADDRESSPOINT" : 33004.46739999,
+				"LANDXADDRESSPOINT" : 34582.0092,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-14/",
+				"INC_CRC" : "7C273CBC31428EC4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83715993176315, 1.4633137683155377 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16491,
+				"NAME" : "Podocarpus polystachyus R.Br. ex Endl.",
+				"DESCRIPTION" : "Common Name : Big-leaved Podocarp. Found in Sembawang Park, next to Beaulieu House",
+				"HT" : "HT 2017-288",
+				"LANDYADDRESSPOINT" : 49431.32109998,
+				"LANDXADDRESSPOINT" : 28427.479,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-288/",
+				"INC_CRC" : "2EA7A652F5B9AE3A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79872869967481, 1.3128434901022534 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16492,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Holland Road, near junction with Belmont Road",
+				"HT" : "HT 2003-109",
+				"LANDYADDRESSPOINT" : 32793.10719999,
+				"LANDXADDRESSPOINT" : 24150.476,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-109/",
+				"INC_CRC" : "75B9BE1531C6D377",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81706130015168, 1.317090599549109 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16493,
+				"NAME" : "Pentadesma butyracea Sabine",
+				"DESCRIPTION" : "Common Name : African Butter Tree. Found in Singapore Botanic Gardens, behind Block 5",
+				"HT" : "HT 2003-97",
+				"LANDYADDRESSPOINT" : 33262.70999999,
+				"LANDXADDRESSPOINT" : 26190.7229,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-97/",
+				"INC_CRC" : "B40308E0757CC95F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81705560043899, 1.3175373303219815 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16494,
+				"NAME" : "Barringtonia asiatica (L.) Kurtz",
+				"DESCRIPTION" : "Common Name : Putat Laut. Found in Singapore Botanic Gardens, Healing Garden",
+				"HT" : "HT 2012-189",
+				"LANDYADDRESSPOINT" : 33312.10719999,
+				"LANDXADDRESSPOINT" : 26190.0889,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-189/",
+				"INC_CRC" : "8402BEA637D33CF2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81635460031676, 1.3069924497909124 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16495,
+				"NAME" : "Ficus kurzii King",
+				"DESCRIPTION" : "Common Name : Burmese Banyan. Found in Singapore Botanic Gardens, Lawn A. Next to Swan Lake",
+				"HT" : "HT 2011-184",
+				"LANDYADDRESSPOINT" : 32146.10899999,
+				"LANDXADDRESSPOINT" : 26112.0665,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2011-184/",
+				"INC_CRC" : "6D3DF05864FF8FB1",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81677920028487, 1.3070755402470784 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16496,
+				"NAME" : "Khaya senegalensis (Desr.) A. Juss.",
+				"DESCRIPTION" : "Common Name : Senegal Mahogany. Found in Singapore Botanic Gardens, Lawn B",
+				"HT" : "HT 2013-212",
+				"LANDYADDRESSPOINT" : 32155.29639999,
+				"LANDXADDRESSPOINT" : 26159.3206,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-212/",
+				"INC_CRC" : "6FE8A55CCA58C2D3",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81393359974565, 1.3136705901035368 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16497,
+				"NAME" : "Erythrophleum suaveolens (Guill. & Perr.) Brenan",
+				"DESCRIPTION" : "Common Name : Ordeal Tree. Found in Singapore Botanic Gardens, National Orchid Garden Nursery",
+				"HT" : "HT 2019-301",
+				"LANDYADDRESSPOINT" : 32884.54539999,
+				"LANDXADDRESSPOINT" : 25842.6373,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-301/",
+				"INC_CRC" : "272E0C51AF32539E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85432769224167, 1.2915723717752294 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16498,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-269",
+				"LANDYADDRESSPOINT" : 30441.03949999,
+				"LANDXADDRESSPOINT" : 30338.1336,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-269/",
+				"INC_CRC" : "9713459510020F60",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85406450670013, 1.291473972728086 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16499,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-249",
+				"LANDYADDRESSPOINT" : 30430.15879999,
+				"LANDXADDRESSPOINT" : 30308.8434,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-249/",
+				"INC_CRC" : "863CB58734266550",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85412116137323, 1.291560693612186 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16500,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-248",
+				"LANDYADDRESSPOINT" : 30439.74799999,
+				"LANDXADDRESSPOINT" : 30315.1485,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-248/",
+				"INC_CRC" : "4C3729E8DBF2A753",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76382006958686, 1.3707913775917666 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16501,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Upper Bukit Timah Road, in open space opposite Gombak Drive. UppBTRd junction with Cashew Rd.",
+				"HT" : "HT 2007-160",
+				"LANDYADDRESSPOINT" : 39200.77379999,
+				"LANDXADDRESSPOINT" : 20265.6587,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-160/",
+				"INC_CRC" : "BCD3FE29801185B7",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81453949958788, 1.3209183700490335 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16502,
+				"NAME" : "Adansonia digitata L.",
+				"DESCRIPTION" : "Common Name : Baobab. Found in Singapore Botanic Gardens, Melati Gate, near Cluny Pk Rd",
+				"HT" : "HT 2016-283",
+				"LANDYADDRESSPOINT" : 33685.96719999,
+				"LANDXADDRESSPOINT" : 25910.0742,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-283/",
+				"INC_CRC" : "9B7AEE380825FF08",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81586790012096, 1.312857259579222 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16503,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in Singapore Botanic Gardens Jungle, tag #8",
+				"HT" : "HT 2012-195",
+				"LANDYADDRESSPOINT" : 32794.60989999,
+				"LANDXADDRESSPOINT" : 26057.9058,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-195/",
+				"INC_CRC" : "2864668B6CBD30D7",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85344317037101, 1.3438074139723812 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16504,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Braddell Road, at Toa Payoh North Flyover Traffic Island",
+				"HT" : "HT 2001-01",
+				"LANDYADDRESSPOINT" : 36216.92169999,
+				"LANDXADDRESSPOINT" : 30239.6473,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-01/",
+				"INC_CRC" : "1018B4DD2AEA93E2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8458656808637, 1.306680819331104 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16505,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Istana Ground",
+				"HT" : "HT 2003-108",
+				"LANDYADDRESSPOINT" : 32111.64759999,
+				"LANDXADDRESSPOINT" : 29396.3762,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-108/",
+				"INC_CRC" : "58FC112BF542A249",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8530130019529, 1.2893169797082418 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16506,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-261",
+				"LANDYADDRESSPOINT" : 30191.64869999,
+				"LANDXADDRESSPOINT" : 30191.8218,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-261/",
+				"INC_CRC" : "771801AEF550B496",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85338311363188, 1.2896440964108689 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16507,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-264",
+				"LANDYADDRESSPOINT" : 30227.81989999,
+				"LANDXADDRESSPOINT" : 30233.0118,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-264/",
+				"INC_CRC" : "C4B3D940BC9AC89E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85392754606916, 1.2912041973050397 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16508,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Connaught Drive",
+				"HT" : "HT 2015-253",
+				"LANDYADDRESSPOINT" : 30400.32829999,
+				"LANDXADDRESSPOINT" : 30293.6011,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-253/",
+				"INC_CRC" : "23526BF70CCEFB61",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85380394428007, 1.29050897509666 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16509,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-266",
+				"LANDYADDRESSPOINT" : 30323.45409999,
+				"LANDXADDRESSPOINT" : 30279.8459,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-266/",
+				"INC_CRC" : "B41B213A97535526",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85359241428488, 1.2900772366554922 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16510,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-265",
+				"LANDYADDRESSPOINT" : 30275.71449999,
+				"LANDXADDRESSPOINT" : 30256.3048,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-265/",
+				"INC_CRC" : "9B1529329BD1B688",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85335767096623, 1.289584161642601 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16511,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-263",
+				"LANDYADDRESSPOINT" : 30221.19259999,
+				"LANDXADDRESSPOINT" : 30230.1803,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-263/",
+				"INC_CRC" : "11F8AE7798905692",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85388275578438, 1.2911208966273502 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16512,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-254",
+				"LANDYADDRESSPOINT" : 30391.11729999,
+				"LANDXADDRESSPOINT" : 30288.6164,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-254/",
+				"INC_CRC" : "55F473231D0B1654",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85397098857258, 1.291291034059244 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16513,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-251",
+				"LANDYADDRESSPOINT" : 30409.93029999,
+				"LANDXADDRESSPOINT" : 30298.4358,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-251/",
+				"INC_CRC" : "726CC08FFC92905E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85395127599556, 1.2912457174041252 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16514,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-252",
+				"LANDYADDRESSPOINT" : 30404.91939999,
+				"LANDXADDRESSPOINT" : 30296.242,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-252/",
+				"INC_CRC" : "0BE6F1910BC8ABF9",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85399733255352, 1.2913566536498384 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16515,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-250",
+				"LANDYADDRESSPOINT" : 30417.18619999,
+				"LANDXADDRESSPOINT" : 30301.3676,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-250/",
+				"INC_CRC" : "9A8DC31A30B30381",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83656467376572, 1.4604727518149716 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16516,
+				"NAME" : "Dimocarpus longan Lour.",
+				"DESCRIPTION" : "Common Name : Mata Kuching. Found in Sembawang Pk, near Shelter J, off Toilet 2 & Fitness Corner",
+				"HT" : "HT 2018-297",
+				"LANDYADDRESSPOINT" : 49117.17559998,
+				"LANDXADDRESSPOINT" : 28361.2371,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-297/",
+				"INC_CRC" : "F7D15372D09A234D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81691029985893, 1.3160813900092883 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16517,
+				"NAME" : "Horsfieldia irya (Gaertn.) Warb.",
+				"DESCRIPTION" : "Common Name : Pianggu. Found in Singapore Botanic Gardens, Lawn XG",
+				"HT" : "HT 2012-197",
+				"LANDYADDRESSPOINT" : 33151.11689999,
+				"LANDXADDRESSPOINT" : 26173.9173,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-197/",
+				"INC_CRC" : "947B5B2E89DB184E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77748327234397, 1.348692260032782 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16518,
+				"NAME" : "Parishia insignis",
+				"DESCRIPTION" : "Common Name : Red Dhup. Found in Hindhede Nature Park, Bt Timah Nature Reserve, along South View Path",
+				"HT" : "HT 2013-208",
+				"LANDYADDRESSPOINT" : 36757.12509999,
+				"LANDXADDRESSPOINT" : 21786.1515,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-208/",
+				"INC_CRC" : "6160F372B5E69BA3",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84304649559611, 1.296556157100335 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16519,
+				"NAME" : "Pterocarpus indicus Willd.",
+				"DESCRIPTION" : "Common Name : Sena. Found in Jalan Rumbia, near junction with Oxley Rise",
+				"HT" : "HT 2003-102",
+				"LANDYADDRESSPOINT" : 30992.11319999,
+				"LANDXADDRESSPOINT" : 29082.6313,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-102/",
+				"INC_CRC" : "C7A611C9EA2EA423",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97277530027073, 1.418449980282852 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16520,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in Pulau Ubin, within National Police Cadet Corps camp site",
+				"HT" : "HT 2003-64",
+				"LANDYADDRESSPOINT" : 44470.97579999,
+				"LANDXADDRESSPOINT" : 43519.5414,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-64/",
+				"INC_CRC" : "1EBDCDAB3B4DEDC4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79756740916781, 1.2812806320081715 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16521,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Pulai. Found in Royal Road end, on slope behind House No. 7, (MSS Alexandra Park)",
+				"HT" : "HT 2003-36",
+				"LANDYADDRESSPOINT" : 29303.05019999,
+				"LANDXADDRESSPOINT" : 24021.1861,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-36/",
+				"INC_CRC" : "293513851D9E9F7C",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79237403094169, 1.275251356704212 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16522,
+				"NAME" : "Terminalia catappa L.",
+				"DESCRIPTION" : "Common Name : Ketapang. Found in Pasir Panjang Food Centre (near PPJ MRT Station)\n",
+				"HT" : "HT 2020-316",
+				"LANDYADDRESSPOINT" : 28636.37259999,
+				"LANDXADDRESSPOINT" : 23443.1947,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-316/",
+				"INC_CRC" : "D5EDAAF07E34F35B",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8219069197965, 1.303671473165767 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16523,
+				"NAME" : "Couroupita guianensis Aubl.",
+				"DESCRIPTION" : "Common Name : Cannon Ball Tree. Found in Tanglin Rd; 2nd Tree from gate of Hse. No. 249",
+				"HT" : "HT 2017-289",
+				"LANDYADDRESSPOINT" : 31778.88899999,
+				"LANDXADDRESSPOINT" : 26729.9865,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-289/",
+				"INC_CRC" : "B5048822DB132E2E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84178159957563, 1.3058120178017805 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16524,
+				"NAME" : "Tamarindus indica L.",
+				"DESCRIPTION" : "Common Name : Asam. Found in Istana, near Nursery car-park",
+				"HT" : "HT 2018-295",
+				"LANDYADDRESSPOINT" : 32015.57809999,
+				"LANDXADDRESSPOINT" : 28941.8561,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-295/",
+				"INC_CRC" : "35244C44C42CFE92",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81588080040483, 1.3110695396172525 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16525,
+				"NAME" : "Dyera costulata (Miq.) Hook.f.",
+				"DESCRIPTION" : "Common Name : Jelutong. Found in Singapore Botanic Gardens, Lawn S",
+				"HT" : "HT 2015-239",
+				"LANDYADDRESSPOINT" : 32596.93299999,
+				"LANDXADDRESSPOINT" : 26059.3401,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-239/",
+				"INC_CRC" : "4BDB59EBFC81C50F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.816566899782, 1.315148000188832 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16526,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Singapore Botanic Gardens, outside Visitor Centre pick-up/drop-off point",
+				"HT" : "HT 2001-27",
+				"LANDYADDRESSPOINT" : 33047.90769999,
+				"LANDXADDRESSPOINT" : 26135.6995,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-27/",
+				"INC_CRC" : "1263A04CF33BA5F7",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80714992958744, 1.284178249409938 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16527,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Jalan Kilang Barat, near Block 1001 Bukit Merah Lane 3 (Railway Corridor)",
+				"HT" : "HT 2020-308",
+				"LANDYADDRESSPOINT" : 29623.44089999,
+				"LANDXADDRESSPOINT" : 25087.6459,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-308/",
+				"INC_CRC" : "DF6ED89C6BC43E16",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97744309984898, 1.3908168998009742 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16528,
+				"NAME" : "Erythroxylum cuneatum (Miq.) Kurz",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-52",
+				"LANDYADDRESSPOINT" : 41415.47159999,
+				"LANDXADDRESSPOINT" : 44039.1903,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-52/",
+				"INC_CRC" : "7EDAE55E702FE380",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8480785846454, 1.296002813316199 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16529,
+				"NAME" : "Artocarpus elasticus Reinw. ex Blume",
+				"DESCRIPTION" : "Common Name : Terap. Found in Fort Canning Park, Fort Green, near Canning Rise L/P 11F",
+				"HT" : "HT 2014-223",
+				"LANDYADDRESSPOINT" : 30930.92999999,
+				"LANDXADDRESSPOINT" : 29642.6588,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-223/",
+				"INC_CRC" : "15E3812D66889146",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81306900058475, 1.277959042311371 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16530,
+				"NAME" : "Cratoxylum cochinchinense (Lour.) Blume",
+				"DESCRIPTION" : "Common Name : Yellow Cow Wood. Found in Telok Blangah Green, near Shelter, Meeting Point 1, Carpark 2",
+				"HT" : "HT 2018-293",
+				"LANDYADDRESSPOINT" : 28935.74709999,
+				"LANDXADDRESSPOINT" : 25746.3841,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-293/",
+				"INC_CRC" : "EA7A6F9A80DE30F9",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86675572322763, 1.4063575209610666 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16531,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : Broad-leafed Mahogany. Found in Seletar Aerospace Drive, after Bus-stop No. 5",
+				"HT" : "HT 2017-286",
+				"LANDYADDRESSPOINT" : 43133.41189999,
+				"LANDXADDRESSPOINT" : 31721.0924,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-286/",
+				"INC_CRC" : "DA61CC429E68DF79",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86708262108934, 1.406370936987326 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16532,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : American Mahogany. Found in Seletar Airbase, Aerospace Drive near Lamp post 64, Seletar Aerospace Park",
+				"HT" : "HT 2003-119",
+				"LANDYADDRESSPOINT" : 43134.89589999,
+				"LANDXADDRESSPOINT" : 31757.4716,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-119/",
+				"INC_CRC" : "8D6E523279F8C69D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.86654634967593, 1.4061113154307374 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16533,
+				"NAME" : "Swietenia macrophylla King",
+				"DESCRIPTION" : "Common Name : American Mahogany. Found in Seletar Airbase, Aerospace Drive near Lamp post 62, Seletar Aerospace Park",
+				"HT" : "HT 2003-118",
+				"LANDYADDRESSPOINT" : 43106.18739999,
+				"LANDXADDRESSPOINT" : 31697.7924,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-118/",
+				"INC_CRC" : "2CE605E04501EB06",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85363624162116, 1.2897469496113265 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16534,
+				"NAME" : "Libidibia ferrea (Mart. ex Tul.) L. P. Queiroz",
+				"DESCRIPTION" : "Common Name : Brazilian Ironwood. Found in Esplanade Park",
+				"HT" : "HT 2017-287",
+				"LANDYADDRESSPOINT" : 30239.19309999,
+				"LANDXADDRESSPOINT" : 30261.1827,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2017-287/",
+				"INC_CRC" : "6542A8BF12CAE9E0",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81699189955621, 1.3219262304086778 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16535,
+				"NAME" : "Sterculia foetida L.",
+				"DESCRIPTION" : "Common Name : Hazel Sterculia. Found in Singapore Botanic Gardens, outside Plant Resource Ctr",
+				"HT" : "HT 2016-282",
+				"LANDYADDRESSPOINT" : 33797.40929999,
+				"LANDXADDRESSPOINT" : 26183.0028,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-282/",
+				"INC_CRC" : "B961A7AB4AB3E438",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79661351970113, 1.2904230412187792 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16536,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Jalan Hang Jebat, in front of Block 109",
+				"HT" : "HT 2005-144",
+				"LANDYADDRESSPOINT" : 30313.97229999,
+				"LANDXADDRESSPOINT" : 23915.0405,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-144/",
+				"INC_CRC" : "778AD42D755E0C7F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79528438988575, 1.2833970927282228 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16537,
+				"NAME" : "Ficus caulocarpa (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : Stem-fruited Fig. Found in No 3 Winchester Road (off), near Pasir Panjang Nursery fence",
+				"HT" : "HT 2019-302",
+				"LANDYADDRESSPOINT" : 29537.08119999,
+				"LANDXADDRESSPOINT" : 23767.1081,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-302/",
+				"INC_CRC" : "F051302171F77566",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84011152308007, 1.2926327508070485 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16538,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Kim Yam Road Stateland, beside Gambier Court condominium",
+				"HT" : "HT 2003-111",
+				"LANDYADDRESSPOINT" : 30558.28209999,
+				"LANDXADDRESSPOINT" : 28755.9959,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-111/",
+				"INC_CRC" : "9932985C58E22023",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79668403211757, 1.281647494900987 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16539,
+				"NAME" : "Ficus religiosa L.",
+				"DESCRIPTION" : "Common Name : Sacred Fig Tree. Found in Canterbury Road, on Stateland near Lamp Post 14",
+				"HT" : "HT 2007-156",
+				"LANDYADDRESSPOINT" : 29343.61739999,
+				"LANDXADDRESSPOINT" : 23922.874,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-156/",
+				"INC_CRC" : "B754AE285E0139B1",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.96736999984022, 1.4153600000614048 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16540,
+				"NAME" : "Ficus stricta (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : . Found in Pulau Ubin, forest, left side of Jalan Noordin toward NPCC campsite, along fence",
+				"HT" : "HT 2013-207",
+				"LANDYADDRESSPOINT" : 44129.26489999,
+				"LANDXADDRESSPOINT" : 42918.0273,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-207/",
+				"INC_CRC" : "A5B99997D162BE66",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77648892589053, 1.3519550944072847 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16541,
+				"NAME" : "Cratoxylum maingayi Dyer",
+				"DESCRIPTION" : "Common Name : Derum. Found in Bukit Timah Nature Reserve, Quarry Road near SingTel Tower",
+				"HT" : "HT 2020-317",
+				"LANDYADDRESSPOINT" : 37117.91539999,
+				"LANDXADDRESSPOINT" : 21675.5002,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-317/",
+				"INC_CRC" : "9A523D7E0E2D1FC0",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89238041297433, 1.314722330868897 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16542,
+				"NAME" : "Khaya nyasica",
+				"DESCRIPTION" : "Common Name : East African Mahogany. Found in Guillemard Road Open Space",
+				"HT" : "HT 2001-16",
+				"LANDYADDRESSPOINT" : 33000.91079999,
+				"LANDXADDRESSPOINT" : 34573.0152,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-16/",
+				"INC_CRC" : "CDC5BDA0C4AF1446",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97595809966046, 1.3904861299863829 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16543,
+				"NAME" : "Syzygium syzygioides (Miq.) Merr. & L.M. Perry",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-128",
+				"LANDYADDRESSPOINT" : 41378.88659999,
+				"LANDXADDRESSPOINT" : 43873.9309,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-128/",
+				"INC_CRC" : "8FD02131CB05AF62",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.9742299999966, 1.3898800002775409 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16544,
+				"NAME" : "Murraya paniculata (L.) Jack",
+				"DESCRIPTION" : "Common Name : Orange Jasmine. Found in ",
+				"HT" : "HT 2019-305",
+				"LANDYADDRESSPOINT" : 41311.85209999,
+				"LANDXADDRESSPOINT" : 43681.6194,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-305/",
+				"INC_CRC" : "E2B1CE6D9DF3DB03",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82437943735394, 1.2879801331864 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16545,
+				"NAME" : "Ficus benghalensis L.",
+				"DESCRIPTION" : "Common Name : Banyan Tree. Found in Within Tiong Bahru Park",
+				"HT" : "HT 2013-204",
+				"LANDYADDRESSPOINT" : 30043.82039999,
+				"LANDXADDRESSPOINT" : 27005.149,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2013-204/",
+				"INC_CRC" : "0C27EDDEC1754EF8",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82117883600297, 1.268108704391851 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16546,
+				"NAME" : "Alstonia angustifolia Miq.",
+				"DESCRIPTION" : "Common Name : Red-leaved Pulai. Found in Mount Faber, along Marang trail",
+				"HT" : "HT 2014-222",
+				"LANDYADDRESSPOINT" : 27846.54199999,
+				"LANDXADDRESSPOINT" : 26648.9387,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-222/",
+				"INC_CRC" : "7C28B22514BF182F",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82884008144461, 1.454181023333258 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16547,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu Hutan. Found in Lagos Circle, in front of House No. 208",
+				"HT" : "HT 2003-57",
+				"LANDYADDRESSPOINT" : 48421.46799999,
+				"LANDXADDRESSPOINT" : 27501.6155,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-57/",
+				"INC_CRC" : "5E1AB3D72A6E2434",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82942280917617, 1.4546897985994445 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16548,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu Hutan. Found in Lagos Circle, in front of House No. 206",
+				"HT" : "HT 2003-60",
+				"LANDYADDRESSPOINT" : 48477.72569999,
+				"LANDXADDRESSPOINT" : 27566.4638,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-60/",
+				"INC_CRC" : "48B299507B234502",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.95522098393575, 1.3208864496201063 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16549,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in At Bedok Food Centre Car Park, opposite Eastwood Centre",
+				"HT" : "HT 2003-78",
+				"LANDYADDRESSPOINT" : 33682.76229999,
+				"LANDXADDRESSPOINT" : 41566.5421,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-78/",
+				"INC_CRC" : "FB99145C81782A5E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8483399999373, 1.2949700000340458 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16550,
+				"NAME" : "Mangifera foetida Lour.",
+				"DESCRIPTION" : "Common Name : Bacang. Found in Canning Rise, opposite lamp-post 7",
+				"HT" : "HT 2014-227",
+				"LANDYADDRESSPOINT" : 30816.72699999,
+				"LANDXADDRESSPOINT" : 29671.7527,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-227/",
+				"INC_CRC" : "F500100CA475D1AC",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8666939629827, 1.382638826559664 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16558,
+				"NAME" : "Cratoxylum formosum (Jack) Dyer",
+				"DESCRIPTION" : "Common Name : Pink Mempat. Found in Nim Crescent Open Space",
+				"HT" : "HT 2020-309",
+				"LANDYADDRESSPOINT" : 40510.71829999,
+				"LANDXADDRESSPOINT" : 31714.2565,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2020-309/",
+				"INC_CRC" : "745CF7AB8EF6D3A5",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81672839967513, 1.3109503402049414 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16559,
+				"NAME" : "Heritiera elata Ridl.",
+				"DESCRIPTION" : "Common Name : Mengkulang. Found in Singapore Botanic Gardens, Lawn O, near HT Kapok Tree",
+				"HT" : "HT 2012-196",
+				"LANDYADDRESSPOINT" : 32583.75189999,
+				"LANDXADDRESSPOINT" : 26153.6698,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-196/",
+				"INC_CRC" : "360BFB8CC34DADE2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81646050024032, 1.310784299759689 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16560,
+				"NAME" : "Dryobalanops aromatica C.F. Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapur. Found in Singapore Botanic Gardens, Lawn O, near HT Kapok Tree",
+				"HT" : "HT 2012-193",
+				"LANDYADDRESSPOINT" : 32565.39219999,
+				"LANDXADDRESSPOINT" : 26123.855,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2012-193/",
+				"INC_CRC" : "31BB1F5210CC01F5",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88428166755665, 1.3556687610351703 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16561,
+				"NAME" : "Tamarindus indica L.",
+				"DESCRIPTION" : "Common Name : Asam. Found in Surin Avenue Park",
+				"HT" : "HT 2001-28",
+				"LANDYADDRESSPOINT" : 37528.53929999,
+				"LANDXADDRESSPOINT" : 33671.6085,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-28/",
+				"INC_CRC" : "C745228EFE52EA31",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82214429588718, 1.267567273578191 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16562,
+				"NAME" : "Alstonia scholaris (L.) R. Br.",
+				"DESCRIPTION" : "Common Name : Indian Pulai. Found in Temenggong Road, on Stateland opposite House No. 22 (gated, Year 2013) - walking access to HT via Marang Road.",
+				"HT" : "HT 2007-173",
+				"LANDYADDRESSPOINT" : 27786.67289999,
+				"LANDXADDRESSPOINT" : 26756.3868,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2007-173/",
+				"INC_CRC" : "EF080D414CEE8FFA",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97432647134252, 1.3905064230020479 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16563,
+				"NAME" : "Ficus kerkhovenii Valeton",
+				"DESCRIPTION" : "Common Name : Johor Fig. Found in Changi, Andover Road near Fairy Point Chalet 7",
+				"HT" : "HT 2005-137",
+				"LANDYADDRESSPOINT" : 41381.11959999,
+				"LANDXADDRESSPOINT" : 43692.3513,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2005-137/",
+				"INC_CRC" : "FB9634593A87BDDD",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97424999987068, 1.3898999999331978 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16564,
+				"NAME" : "Murraya paniculata (L.) Jack",
+				"DESCRIPTION" : "Common Name : Orange Jasmine. Found in ",
+				"HT" : "HT 2018-296",
+				"LANDYADDRESSPOINT" : 41314.06369999,
+				"LANDXADDRESSPOINT" : 43683.845,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2018-296/",
+				"INC_CRC" : "77445D33CFEBCAA2",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84829080892773, 1.2947720610965996 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16551,
+				"NAME" : "Maranthes corymbosa Blume",
+				"DESCRIPTION" : "Common Name : Sea Beam. Found in Canning Rise, near pedestrian underpass",
+				"HT" : "HT 2001-31",
+				"LANDYADDRESSPOINT" : 30794.83989999,
+				"LANDXADDRESSPOINT" : 29666.2783,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-31/",
+				"INC_CRC" : "E6A66E33AFF662F6",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.98004872700689, 1.3886393449876804 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16552,
+				"NAME" : "Ficus caulocarpa (Miq.) Miq.",
+				"DESCRIPTION" : "Common Name : Stem-fruited Fig. Found in Changi, Hendon Road, opposite No. 35",
+				"HT" : "HT 2014-221",
+				"LANDYADDRESSPOINT" : 41174.70569999,
+				"LANDXADDRESSPOINT" : 44329.1784,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-221/",
+				"INC_CRC" : "9DBA0EE157A2FE00",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.82760499860846, 1.2769594412469898 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16553,
+				"NAME" : "Ficus elastica Roxb. ex Hornem.",
+				"DESCRIPTION" : "Common Name : Indian Rubber Tree. Found in ",
+				"HT" : "HT 2024-329",
+				"LANDYADDRESSPOINT" : 28825.20819999,
+				"LANDXADDRESSPOINT" : 27364.124,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2024-329/",
+				"INC_CRC" : "2FA867A18FDBD45D",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83700226868183, 1.27481843421579 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16554,
+				"NAME" : "Mangifera caesia Jack",
+				"DESCRIPTION" : "Common Name : Binjai. Found in Spottiswoode Park Road, opposite Spottiswoode Apartments",
+				"HT" : "HT 2003-89",
+				"LANDYADDRESSPOINT" : 28588.46629999,
+				"LANDXADDRESSPOINT" : 28409.9656,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-89/",
+				"INC_CRC" : "64C80311B1A868D3",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8329272157259, 1.3413415168370912 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16555,
+				"NAME" : "Mangifera foetida Lour.",
+				"DESCRIPTION" : "Common Name : Horse Mango. Found in MacRitchie Reservoir Park, near Public Utilities Board office",
+				"HT" : "HT 2003-90",
+				"LANDYADDRESSPOINT" : 35944.24619999,
+				"LANDXADDRESSPOINT" : 27956.4455,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-90/",
+				"INC_CRC" : "D2946F104E46B8AC",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80766321026168, 1.4014158495972557 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16556,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Silk Cotton Tree. Found in Upper Seletar Reservoir Park, near golf course",
+				"HT" : "HT 2008-167",
+				"LANDYADDRESSPOINT" : 42586.97589999,
+				"LANDXADDRESSPOINT" : 25144.9059,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-167/",
+				"INC_CRC" : "E56F85AF60D0811B",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80811322068082, 1.4053990034082708 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16557,
+				"NAME" : "Erythrophleum suaveolens (Guill. & Perr.) Brenan",
+				"DESCRIPTION" : "Common Name : Ordeal Tree. Found in Upper Seletar Reservoir Park, on slope behind carpark along Mandai Rd.",
+				"HT" : "HT 2010-176",
+				"LANDYADDRESSPOINT" : 43027.41239999,
+				"LANDXADDRESSPOINT" : 25194.9907,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-176/",
+				"INC_CRC" : "EC8FAE216DD9E5A4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84586885324967, 1.292569592352833 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16565,
+				"NAME" : "Artocarpus elasticus Reinw. ex Blume",
+				"DESCRIPTION" : "Common Name : Terap. Found in Fort Canning Pk, beh. Blk 2, R Val Rd",
+				"HT" : "HT 2016-279",
+				"LANDYADDRESSPOINT" : 30551.30079999,
+				"LANDXADDRESSPOINT" : 29396.737,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2016-279/",
+				"INC_CRC" : "E0FDF7845DD5C2D4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84642827411574, 1.2929333431343606 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16566,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Madras Thorn. Found in Fort Canning Park, along path beside Service Reservoir",
+				"HT" : "HT 2001-04",
+				"LANDYADDRESSPOINT" : 30591.52279999,
+				"LANDXADDRESSPOINT" : 29458.9955,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-04/",
+				"INC_CRC" : "2BD0D30FA797A54E",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.97697319986158, 1.388900490313526 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16567,
+				"NAME" : "Sindora × changiensis",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2003-115",
+				"LANDYADDRESSPOINT" : 41203.56089999,
+				"LANDXADDRESSPOINT" : 43986.9093,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-115/",
+				"INC_CRC" : "6AB8904036096411",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85402657711904, 1.2909888952705129 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16568,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Connaught Drive",
+				"HT" : "HT 2015-267",
+				"LANDYADDRESSPOINT" : 30376.52139999,
+				"LANDXADDRESSPOINT" : 30304.6226,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-267/",
+				"INC_CRC" : "9018356AC7BF16BB",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88630684876392, 1.3486857798624314 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16569,
+				"NAME" : "Mimusops elengi L.",
+				"DESCRIPTION" : "Common Name : Tanjong Tree. Found in Block 137 Lor Ah Soo, Hougang Ave 1",
+				"HT" : "HT 2019-304",
+				"LANDYADDRESSPOINT" : 36756.40139999,
+				"LANDXADDRESSPOINT" : 33897.0049,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-304/",
+				"INC_CRC" : "B8CA90B547C51647",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.91282457158118, 1.3006403949865522 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16570,
+				"NAME" : "Cratoxylum formosum (Jack) Dyer",
+				"DESCRIPTION" : "Common Name : Derum. Found in ",
+				"HT" : "HT 2022-321",
+				"LANDYADDRESSPOINT" : 31443.86439999,
+				"LANDXADDRESSPOINT" : 36848.3044,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2022-321/",
+				"INC_CRC" : "C901EBD85DAE54F4",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81567650012128, 1.315538939995316 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16571,
+				"NAME" : "Hymenaea courbaril",
+				"DESCRIPTION" : "Common Name : West Indian Locust Tree. Found in Singapore Botanic Gardens, Corner House Lawn",
+				"HT" : "HT 2014-231",
+				"LANDYADDRESSPOINT" : 33091.13649999,
+				"LANDXADDRESSPOINT" : 26036.6069,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-231/",
+				"INC_CRC" : "AAEBB4099145303A",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84804816541875, 1.2919602195653095 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16572,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Pukul Lima. Found in Fort Canning Park, Parit Singapura",
+				"HT" : "HT 2014-228",
+				"LANDYADDRESSPOINT" : 30483.92079999,
+				"LANDXADDRESSPOINT" : 29639.276,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2014-228/",
+				"INC_CRC" : "364350F3E28EAD3B",
+				"FMEL_UPD_D" : "20250818152419"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84626139932594, 1.2932544604323457 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16343,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Manila Tamarind. Found in Fort Canning Park, along path beside Service Reservoir",
+				"HT" : "HT 2001-06",
+				"LANDYADDRESSPOINT" : 30627.03019999,
+				"LANDXADDRESSPOINT" : 29440.4236,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-06/",
+				"INC_CRC" : "A8D6F653D18459E9",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84603229022983, 1.2933350802945092 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16344,
+				"NAME" : "Pithecellobium dulce",
+				"DESCRIPTION" : "Common Name : Manila Tamarind. Found in Fort Canning Park, along path beside Service Reservoir",
+				"HT" : "HT 2001-05",
+				"LANDYADDRESSPOINT" : 30635.94459999,
+				"LANDXADDRESSPOINT" : 29414.9257,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-05/",
+				"INC_CRC" : "30BD094036C5D6B2",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.73325399998183, 1.438678000286811 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16345,
+				"NAME" : "Terminalia subspathulata King",
+				"DESCRIPTION" : "Common Name : . Found in ",
+				"HT" : "HT 2022-322",
+				"LANDYADDRESSPOINT" : 46707.46519998,
+				"LANDXADDRESSPOINT" : 16864.3443,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2022-322/",
+				"INC_CRC" : "31B359CC2EEFEE88",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78160000031146, 1.307439999816765 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16346,
+				"NAME" : "Ficus drupacea Thunb.",
+				"DESCRIPTION" : "Common Name : Brown Woolly Fig. Found in ",
+				"HT" : "HT 2010-1003",
+				"LANDYADDRESSPOINT" : 32195.64969999,
+				"LANDXADDRESSPOINT" : 22244.2022,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2010-1003/",
+				"INC_CRC" : "BEFD920AF8BC137B",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81815959991047, 1.3081631796300468 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16347,
+				"NAME" : "Calophyllum inophyllum L.",
+				"DESCRIPTION" : "Common Name : Penaga Laut. Found in Singapore Botanic Gardens, near Botany Centre Auditorium",
+				"HT" : "HT 2001-20",
+				"LANDYADDRESSPOINT" : 32275.56099999,
+				"LANDXADDRESSPOINT" : 26312.947,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-20/",
+				"INC_CRC" : "5BC3DBAC776C2CE2",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8150393999905, 1.3099719604220743 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16348,
+				"NAME" : "Samanea saman (Jacq.) Merr.",
+				"DESCRIPTION" : "Common Name : Rain Tree. Found in Singapore Botanic Gardens, Lawn G",
+				"HT" : "HT 2015-270",
+				"LANDYADDRESSPOINT" : 32475.56899999,
+				"LANDXADDRESSPOINT" : 25965.6993,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2015-270/",
+				"INC_CRC" : "3059E2105003DCC4",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84731273986614, 1.3046746693039544 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16349,
+				"NAME" : "Mangifera indica L.",
+				"DESCRIPTION" : "Common Name : Mango. Found in ",
+				"HT" : "HT 2021-319",
+				"LANDYADDRESSPOINT" : 31889.81869999,
+				"LANDXADDRESSPOINT" : 29557.4217,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2021-319/",
+				"INC_CRC" : "283CDBF2C9B5C76E",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84825061232524, 1.3040688019091833 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16350,
+				"NAME" : "Peltophorum pterocarpum (DC.) Backer ex K.Heyne",
+				"DESCRIPTION" : "Common Name : Yellow Flame. Found in Mount Emily Park, near Upp Wilkie Rd round-about",
+				"HT" : "HT 2019-306",
+				"LANDYADDRESSPOINT" : 31822.82559999,
+				"LANDXADDRESSPOINT" : 29661.7987,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2019-306/",
+				"INC_CRC" : "60AE6B77BDD7D96F",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83599905723986, 1.3225870652421285 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16351,
+				"NAME" : "Litchi chinensis Sonn.",
+				"DESCRIPTION" : "Common Name : Litchee. Found in Mount Rosie Road, opposite House No. 11J",
+				"HT" : "HT 2001-02",
+				"LANDYADDRESSPOINT" : 33870.47519999,
+				"LANDXADDRESSPOINT" : 28298.3105,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-02/",
+				"INC_CRC" : "1CC6A28EB381DC84",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8068687496782, 1.4001186997256474 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16352,
+				"NAME" : "Ceiba pentandra (L.) Gaertn.",
+				"DESCRIPTION" : "Common Name : Kapok Tree. Found in Upper Seletar Reservoir Park, behind toilet blocks (near Rocket Tower)",
+				"HT" : "HT 2008-166",
+				"LANDYADDRESSPOINT" : 42443.54459999,
+				"LANDXADDRESSPOINT" : 25056.4916,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-166/",
+				"INC_CRC" : "B035F94DB1327FB3",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.85336081591484, 1.2871746542607767 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16353,
+				"NAME" : "Tamarindus indica L.",
+				"DESCRIPTION" : "Common Name : Tamarind. Found in Fullerton Road, entrance to The Fullerton Waterboat House garden",
+				"HT" : "HT 2008-170",
+				"LANDYADDRESSPOINT" : 29954.76169999,
+				"LANDXADDRESSPOINT" : 30230.5324,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2008-170/",
+				"INC_CRC" : "80A437443494E6C2",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88686015767715, 1.296959135655864 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16354,
+				"NAME" : "Eucalyptus deglupta",
+				"DESCRIPTION" : "Common Name : Mindanao Gum. Found in Katong Park",
+				"HT" : "HT 2003-53",
+				"LANDYADDRESSPOINT" : 31036.73339999,
+				"LANDXADDRESSPOINT" : 33958.7054,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-53/",
+				"INC_CRC" : "E2B119FFC14ECBC5",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78209250983414, 1.332917393663147 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16355,
+				"NAME" : "Tabebuia rosea (Bertol.) DC.",
+				"DESCRIPTION" : "Common Name : Trumpet Tree. Found in ",
+				"HT" : "HT 2023-01001",
+				"LANDYADDRESSPOINT" : 35012.80909999,
+				"LANDXADDRESSPOINT" : 22299.072,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-01001/",
+				"INC_CRC" : "6D699ADDD2728C61",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83976707220337, 1.3893245304153972 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16356,
+				"NAME" : "Juniperus chinensis",
+				"DESCRIPTION" : "Common Name : Chinese Juniper. Found in ",
+				"HT" : "HT 2023-01000",
+				"LANDYADDRESSPOINT" : 41249.96439999,
+				"LANDXADDRESSPOINT" : 28717.6334,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2023-01000/",
+				"INC_CRC" : "E0C5C437FEB77A85",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8484723000952, 1.295197799693447 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16357,
+				"NAME" : "Maranthes corymbosa Blume",
+				"DESCRIPTION" : "Common Name : Merbatu. Found in ",
+				"HT" : "HT 2001-30",
+				"LANDYADDRESSPOINT" : 30841.91599999,
+				"LANDXADDRESSPOINT" : 29686.4764,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2001-30/",
+				"INC_CRC" : "ABEFB794C90E2BDC",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84426739977656, 1.2218773596542036 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16358,
+				"NAME" : "Alstonia angustiloba Miq.",
+				"DESCRIPTION" : "Common Name : Common Pulai. Found in ",
+				"HT" : "HT 2003-39",
+				"LANDYADDRESSPOINT" : 22734.51959999,
+				"LANDXADDRESSPOINT" : 29218.5418,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-39/",
+				"INC_CRC" : "9A555D9D71E4B7E3",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79387330044591, 1.2796702303281473 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16359,
+				"NAME" : "Calophyllum inophyllum L.",
+				"DESCRIPTION" : "Common Name : Penaga Laut. Found in ",
+				"HT" : "HT 2003-46",
+				"LANDYADDRESSPOINT" : 29124.98629999,
+				"LANDXADDRESSPOINT" : 23610.0591,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-46/",
+				"INC_CRC" : "BF85544E6543DD5E",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83052800034883, 1.45517428955103 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16360,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu. Found in ",
+				"HT" : "HT 2003-54",
+				"LANDYADDRESSPOINT" : 48531.29809998,
+				"LANDXADDRESSPOINT" : 27689.4538,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-54/",
+				"INC_CRC" : "291493EC39B62F64",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84549179975795, 1.2206777300251574 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16361,
+				"NAME" : "Cyrtophyllum fragrans (Roxb.) DC.",
+				"DESCRIPTION" : "Common Name : Tembusu. Found in ",
+				"HT" : "HT 2003-59",
+				"LANDYADDRESSPOINT" : 22601.87139999,
+				"LANDXADDRESSPOINT" : 29354.8112,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-59/",
+				"INC_CRC" : "C70AC29FE074C9EE",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8414308001491, 1.2781683998536078 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16362,
+				"NAME" : "Ficus religiosa L.",
+				"DESCRIPTION" : "Common Name : Bodhi Tree. Found in ",
+				"HT" : "HT 2003-69",
+				"LANDYADDRESSPOINT" : 28958.88929999,
+				"LANDXADDRESSPOINT" : 28902.8251,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-69/",
+				"INC_CRC" : "39A57CB0BF0D81C3",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84859039981556, 1.219776789913277 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16363,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in ",
+				"HT" : "HT 2003-74",
+				"LANDYADDRESSPOINT" : 22502.25189999,
+				"LANDXADDRESSPOINT" : 29699.6686,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-74/",
+				"INC_CRC" : "6AD55B774E9DF45A",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84763800036964, 1.2186516697396441 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16364,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in ",
+				"HT" : "HT 2003-75",
+				"LANDYADDRESSPOINT" : 22377.84139999,
+				"LANDXADDRESSPOINT" : 29593.6725,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-75/",
+				"INC_CRC" : "4C44BA884BF5D5A4",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84524270008635, 1.221089459744154 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16365,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in ",
+				"HT" : "HT 2003-76",
+				"LANDYADDRESSPOINT" : 22647.39819999,
+				"LANDXADDRESSPOINT" : 29327.0876,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-76/",
+				"INC_CRC" : "4301D67E6F753AEB",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84548329970212, 1.2212609299450325 ]
+			},
+			"properties" : {
+				"OBJECTID" : 16366,
+				"NAME" : "Ficus superba Miq.",
+				"DESCRIPTION" : "Common Name : Sea Fig. Found in ",
+				"HT" : "HT 2003-77",
+				"LANDYADDRESSPOINT" : 22666.35859999,
+				"LANDXADDRESSPOINT" : 29353.8649,
+				"HYPERLINK" : "https://heritagetrees.nparks.gov.sg/ht-2003-77/",
+				"INC_CRC" : "10C76EAD17A41361",
+				"FMEL_UPD_D" : "20250818152418"
+			}
+		}
+	]
+}

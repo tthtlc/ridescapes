@@ -1,0 +1,16 @@
+{
+  "name": "Tree Conservation Area",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_52b9eabe398353bd6acd9aee15b13f72",
+  "source_url": "https://data.gov.sg/datasets/d_52b9eabe398353bd6acd9aee15b13f72/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:56:04.646569+00:00",
+  "source_last_updated_at": "2026-10-29T10:06:53+08:00",
+  "attribution": "Contains information from the Tree Conservation Area dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Indicative gazetted boundaries; check the current Parks and Trees Act and NParks guidance.",
+  "fixture_file": "nparks_tree_conservation_areas_2026-10-29.geojson",
+  "fixture_bytes": 148544,
+  "fixture_sha256": "b7e14a00f0afa90f0470aa8da48886274a15b9f6e6b7eb768e551dabf7283a9a",
+  "prepared_at": "2026-11-27T02:59:37.941736+00:00"
+}

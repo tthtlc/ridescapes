@@ -1,0 +1,119 @@
+{
+  "dataset_id": "d_306cc1018cb733346681883ee6d73054",
+  "name": "NParks Tracks",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_306cc1018cb733346681883ee6d73054/view",
+  "source_last_updated_at": "2026-10-30T10:06:58+08:00",
+  "retrieved_at": "2026-11-27T02:55:23.864211+00:00",
+  "dataset_size_bytes": 25252264,
+  "downloaded_bytes": 25252264,
+  "file": "source.geojson",
+  "description": "This dataset provides the indicative locations of the tracks within areas managed by the National Parks Board. Also included are the Park Connector Networks. Where possible, the tracks within parks and nature reserves are connected to the park connector network. Inaccuracies may exist.",
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PARK",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "TYPE",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PARK_TYPE",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PATH_WIDTH",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "AMA_CATEGORY",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "ALLOW_WALKING",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "ALLOW_CYCLING",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "ALLOW_WHEELING",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "ALLOW_PMD",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.LEN",
+      "description": ""
+    }
+  ]
+}

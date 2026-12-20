@@ -1,0 +1,16 @@
+{
+  "name": "Coastal and Marine Habitat Map of Singapore 2010/2011",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_37d905893542417ee27c2f9153c08330",
+  "source_url": "https://data.gov.sg/datasets/d_37d905893542417ee27c2f9153c08330/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:54:35.201913+00:00",
+  "source_last_updated_at": "2026-10-29T10:07:01+08:00",
+  "attribution": "Contains information from the Coastal and Marine Habitat Map of Singapore 2010/2011 dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Historical 2010/2011 habitat baseline, not current extent, condition or public access.",
+  "fixture_file": "nparks_coastal_marine_habitat_2026-10-29.geojson",
+  "fixture_bytes": 36256236,
+  "fixture_sha256": "7e67025fd3b7e755ca7b8f71be9f83eea1ccba2d6472ed3a4a21293d69161fa7",
+  "prepared_at": "2026-11-27T02:59:37.940919+00:00"
+}

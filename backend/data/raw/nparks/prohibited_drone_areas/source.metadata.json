@@ -1,0 +1,71 @@
+{
+  "dataset_id": "d_15457a8f67905fb6ed890fca2ebac5f7",
+  "name": "Prohibited Drone flying areas at NParks Nature Reserves, Nature Parks and Gardens",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_15457a8f67905fb6ed890fca2ebac5f7/view",
+  "source_last_updated_at": "2026-10-29T10:06:49+08:00",
+  "retrieved_at": "2026-11-27T02:56:04.505155+00:00",
+  "dataset_size_bytes": 975881,
+  "downloaded_bytes": 975881,
+  "file": "source.geojson",
+  "description": "The boundary of the following Nature Reserves, Nature Parks and Gardens which have prohibited drone flying within their premises: Bukit Batok Nature Park, Bukit Batok Town Park, Bukit Timah Nature Reserve, Central Catchment Nature Reserve, Chestnut Nature Park, Dairy Farm Nature Park, Hindhede Nature Park, Jurong Lake Gardens, Kranji Coastal Nature Park, Kranji Marshes, Kranji Reservoir Park, Labrador Nature Reserve (including Berlayer Creek), Lower Peirce Reservoir Park, Mandai Mudflats, Pulau Ubin, Singapore Botanic Gardens, Springleaf Nature Park, Sungei Buloh Wetland Reserve, Thomson Nature Park, Upper Peirce Reservoir Park, Upper Seletar Reservoir Park, Windsor Nature Park and Zhenghua Nature Park. ",
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PARK_NAME",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "REASON",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.AREA",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.LEN",
+      "description": ""
+    }
+  ]
+}

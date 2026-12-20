@@ -1,0 +1,79 @@
+{
+  "dataset_id": "d_0bb9834ae2256f7840bd6cb5129d1113",
+  "name": "Nature Playgardens",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_0bb9834ae2256f7840bd6cb5129d1113/view",
+  "source_last_updated_at": "2026-11-11T15:38:25+08:00",
+  "retrieved_at": "2026-11-27T02:55:22.527447+00:00",
+  "dataset_size_bytes": 21760,
+  "downloaded_bytes": 21760,
+  "file": "source.geojson",
+  "description": null,
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "NAME",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Geo Coordinate (Latitude)",
+        "value": "LATITUDE"
+      },
+      "attribute": "LATITUDE",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Geo Coordinate (Longitude)",
+        "value": "LONGITUDE"
+      },
+      "attribute": "LONGITUDE",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "DESCRIPTION",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "CDC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    }
+  ]
+}

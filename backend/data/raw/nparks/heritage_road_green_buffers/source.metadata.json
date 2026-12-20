@@ -1,0 +1,71 @@
+{
+  "dataset_id": "d_9233bdb05de067c3b3db21b836467a6a",
+  "name": "Heritage Road Green Buffers",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_9233bdb05de067c3b3db21b836467a6a/view",
+  "source_last_updated_at": "2026-10-29T10:06:50+08:00",
+  "retrieved_at": "2026-11-27T02:55:02.079162+00:00",
+  "dataset_size_bytes": 254367,
+  "downloaded_bytes": 254367,
+  "file": "source.geojson",
+  "description": "The Heritage Roads scheme was implemented by the Government in 2005 to recognise and protect roads with lush roadside trees and multi-layered vegetation that create green walls\" and \"green tunnels\" effects along certain roads.The data show the extent of the Heritage Road Green Buffer whereby written approval must be obtained from the Commissioner of Parks & Recreation for the cutting or removal of any tree or plant within the designated Heritage Road Green Buffer. This includes any altering, closing up or removal of any Heritage Road Green Buffer; erecting or placing of any structure or object (whether temporary or permanent) in, above, across or under any Heritage Road Green Buffer; and erecting, constructing or laying within any Heritage Road Green Buffer any fence, retaining wall, foundation, manhole, pipe, cable, mains or any obstruction or structure (whether temporary or permanent).\"",
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "ROAD_NM",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "DESCRIPT",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.AREA",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.LEN",
+      "description": ""
+    }
+  ]
+}

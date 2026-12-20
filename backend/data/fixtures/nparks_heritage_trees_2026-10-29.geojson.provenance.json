@@ -1,0 +1,16 @@
+{
+  "name": "Heritage Trees",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_644ff187b6d14d6316f47284a4a6c81f",
+  "source_url": "https://data.gov.sg/datasets/d_644ff187b6d14d6316f47284a4a6c81f/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:55:02.247604+00:00",
+  "source_last_updated_at": "2026-10-29T10:06:51+08:00",
+  "attribution": "Contains information from the Heritage Trees dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Mapped Heritage Trees are not public access points; do not disturb the tree or root zone.",
+  "fixture_file": "nparks_heritage_trees_2026-10-29.geojson",
+  "fixture_bytes": 149987,
+  "fixture_sha256": "7f9a1b6413735824704993994b5491c30dcb9d1b746e80a5c17a6f59629d835f",
+  "prepared_at": "2026-11-27T02:59:37.942245+00:00"
+}

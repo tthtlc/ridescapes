@@ -1,0 +1,71 @@
+{
+  "dataset_id": "d_a69ef89737379f231d2ae93fd1c5707f",
+  "name": "Park Connector Loop",
+  "publisher": "National Parks Board",
+  "format": "GEOJSON",
+  "source_url": "https://data.gov.sg/datasets/d_a69ef89737379f231d2ae93fd1c5707f/view",
+  "source_last_updated_at": "2026-10-29T10:06:56+08:00",
+  "retrieved_at": "2026-11-27T02:55:44.068734+00:00",
+  "dataset_size_bytes": 2008356,
+  "downloaded_bytes": 2008356,
+  "file": "source.geojson",
+  "description": "This dataset shows the indicative segments of the Park Connector Loop. The Park Connector Loop are islandwide network of linear open spaces around major residential areas, linking up parks and nature sites. An important part of Singapore's transformation into a City in a Garden, the Park Connector Loop brings you through the lush greenery and natural splendour of our island, as well as a wide range of exciting recreational activities.",
+  "geo_json_properties": [
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "OBJECTID",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PARK",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "PCN_LOOP",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "MORE_INFO",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Text",
+        "value": "TEXT"
+      },
+      "attribute": "INC_CRC",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "FMEL_UPD_D",
+      "description": ""
+    },
+    {
+      "dataType": {
+        "label": "Numeric",
+        "value": "NUMERIC"
+      },
+      "attribute": "SHAPE.LEN",
+      "description": ""
+    }
+  ]
+}

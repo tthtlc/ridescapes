@@ -1,0 +1,16 @@
+{
+  "name": "NParks Tracks",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_306cc1018cb733346681883ee6d73054",
+  "source_url": "https://data.gov.sg/datasets/d_306cc1018cb733346681883ee6d73054/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:55:23.864211+00:00",
+  "source_last_updated_at": "2026-10-30T10:06:58+08:00",
+  "attribution": "Contains information from the NParks Tracks dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Indicative tracks with source ALLOW_* attributes. Attributes can be incomplete or stale; signage and ground conditions govern. Not a field-verified cycling route.",
+  "fixture_file": "nparks_tracks_2026-10-30.geojson",
+  "fixture_bytes": 25252264,
+  "fixture_sha256": "2df9d9170d716ceefc2e82aa8889a21a27a3a086996bf330a6ab6b21cb1f0627",
+  "prepared_at": "2026-11-27T02:59:37.893313+00:00"
+}

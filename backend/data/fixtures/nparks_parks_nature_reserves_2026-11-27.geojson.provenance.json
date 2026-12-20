@@ -1,0 +1,16 @@
+{
+  "name": "NParks Parks and Nature Reserves",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_77d7ec97be83d44f61b85454f844382f",
+  "source_url": "https://data.gov.sg/datasets/d_77d7ec97be83d44f61b85454f844382f/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:55:44.289198+00:00",
+  "source_last_updated_at": "2026-11-27T10:06:46+08:00",
+  "attribution": "Contains information from the NParks Parks and Nature Reserves dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Indicative managed-area boundaries only; not a legal survey or an access/opening-hours statement. Reference layer, never part of the routing graph.",
+  "fixture_file": "nparks_parks_nature_reserves_2026-11-27.geojson",
+  "fixture_bytes": 3095917,
+  "fixture_sha256": "032a96ae1cde6057a2fd701b51388fc019df1b6e63e2a599e97a5942ada70526",
+  "prepared_at": "2026-11-27T02:59:37.856887+00:00"
+}

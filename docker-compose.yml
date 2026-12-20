@@ -1,0 +1,113 @@
+name: ridescapes
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ridescapes
+      POSTGRES_USER: ridescapes
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ridescapes}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ridescapes -d ridescapes"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    ports:
+      - "127.0.0.1:6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    environment:
+      RS_ENVIRONMENT: ${RS_ENVIRONMENT:-development}
+      RS_DEBUG: "false"
+      RS_DATABASE_URL: postgresql+asyncpg://ridescapes:${POSTGRES_PASSWORD:-ridescapes}@db:5432/ridescapes
+      RS_REDIS_URL: redis://redis:6379/0
+      RS_SECRET_KEY: ${RS_SECRET_KEY:-dev-only-change-me-please-32-character-secret}
+      RS_PUBLIC_BASE_URL: ${RS_PUBLIC_BASE_URL:-http://localhost:8000}
+      RS_FRONTEND_BASE_URL: ${RS_FRONTEND_BASE_URL:-http://localhost:3000}
+      RS_COOKIE_SECURE: ${RS_COOKIE_SECURE:-false}
+      RS_CORS_ORIGINS: '${RS_CORS_ORIGINS:-["http://localhost:3000"]}'
+      RS_TRUST_PROXY_HEADERS: ${RS_TRUST_PROXY_HEADERS:-false}
+      RS_MEDIA_STORAGE: local
+      RS_MEDIA_DIR: /data/media
+      RS_MEDIA_SKIP_SCAN: ${RS_MEDIA_SKIP_SCAN:-true}
+      RS_DEMO_MODE: "true"
+      # Google sign-in. Leave both blank to keep the provider disabled.
+      RS_GOOGLE_CLIENT_ID: ${RS_GOOGLE_CLIENT_ID:-}
+      RS_GOOGLE_CLIENT_SECRET: ${RS_GOOGLE_CLIENT_SECRET:-}
+      RS_GOOGLE_REDIRECT_URI: ${RS_GOOGLE_REDIRECT_URI:-}
+      # Optional generic OIDC providers as a JSON object (see .env.example).
+      RS_OIDC_PROVIDERS: ${RS_OIDC_PROVIDERS:-}
+      RS_WEATHER_ENABLED: ${RS_WEATHER_ENABLED:-true}
+      RS_ONEMAP_ENABLED: ${RS_ONEMAP_ENABLED:-true}
+      RS_ELEVATION_PROVIDER: ${RS_ELEVATION_PROVIDER:-opentopodata}
+      RS_FALLBACK_ROUTER_ENABLED: ${RS_FALLBACK_ROUTER_ENABLED:-true}
+      RS_FALLBACK_ROUTER_URL: ${RS_FALLBACK_ROUTER_URL:-https://brouter.de/brouter}
+      RS_FALLBACK_ROUTER_PROFILE: ${RS_FALLBACK_ROUTER_PROFILE:-trekking}
+      RS_FALLBACK_ROUTER_MAX_DISTANCE_KM: ${RS_FALLBACK_ROUTER_MAX_DISTANCE_KM:-80}
+    volumes:
+      - backend_media:/data/media
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  seed:
+    profiles: ["seed"]
+    build:
+      context: ./backend
+    environment:
+      RS_ENVIRONMENT: development
+      RS_DATABASE_URL: postgresql+asyncpg://ridescapes:${POSTGRES_PASSWORD:-ridescapes}@db:5432/ridescapes
+      RS_REDIS_URL: redis://redis:6379/0
+      RS_SECRET_KEY: ${RS_SECRET_KEY:-dev-only-change-me-please-32-character-secret}
+      RS_MEDIA_DIR: /data/media
+      RS_MEDIA_SKIP_SCAN: "true"
+      RS_DEMO_MODE: "true"
+    volumes:
+      - backend_media:/data/media
+    depends_on:
+      backend:
+        condition: service_healthy
+    command: ["python", "-m", "app.seeds.seed", "--reset"]
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        API_INTERNAL_URL: http://backend:8000
+    restart: unless-stopped
+    environment:
+      API_INTERNAL_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  db_data:
+  redis_data:
+  backend_media:

@@ -1,0 +1,601 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "NATURE_PLAYGARDENS",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81788790000002, 1.3209567000000106 ]
+			},
+			"properties" : {
+				"OBJECTID" : 39,
+				"NAME" : "Jacob Ballas Children's Garden",
+				"LATITUDE" : 1.3209567,
+				"LONGITUDE" : 103.8178879,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "B44FE7169F8522E2",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.90782239999999, 1.2994135000000142 ]
+			},
+			"properties" : {
+				"OBJECTID" : 40,
+				"NAME" : "Raintree Cove @ East Coast Park (Area C)",
+				"LATITUDE" : 1.2994135,
+				"LONGITUDE" : 103.9078224,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "D912D2F9F8D326AD",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.80111340000002, 1.2792537999999922 ]
+			},
+			"properties" : {
+				"OBJECTID" : 41,
+				"NAME" : "Nature Playgarden @ HortPark",
+				"LATITUDE" : 1.2792538,
+				"LONGITUDE" : 103.8011134,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "8076DE38619A4E48",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.769812, 1.4378189000000248 ]
+			},
+			"properties" : {
+				"OBJECTID" : 42,
+				"NAME" : "Nature Playgarden @ Marsiling Park",
+				"LATITUDE" : 1.4378189,
+				"LONGITUDE" : 103.769812,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "A7F554749CE36E4E",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.87177350000002, 1.3795574000000101 ]
+			},
+			"properties" : {
+				"OBJECTID" : 43,
+				"NAME" : "Nature Playgarden @ Ang Mo Kio Linear Park",
+				"LATITUDE" : 1.3795574,
+				"LONGITUDE" : 103.8717735,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "CA4155F4F4B14D58",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.92474170000003, 1.3044600999999716 ]
+			},
+			"properties" : {
+				"OBJECTID" : 44,
+				"NAME" : "Nature Playgarden @ Cyclist Park, East Coast Park (Area D)",
+				"LATITUDE" : 1.3044601,
+				"LONGITUDE" : 103.9247417,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "6C7586AD14A370DE",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84482259999999, 1.29350340000002 ]
+			},
+			"properties" : {
+				"OBJECTID" : 45,
+				"NAME" : "Jubilee Park @ Fort Canning Park",
+				"LATITUDE" : 1.2935034,
+				"LONGITUDE" : 103.8448226,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "4810E243396FE9B2",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.72667669999998, 1.3341925999999944 ]
+			},
+			"properties" : {
+				"OBJECTID" : 46,
+				"NAME" : "Forest Ramble @ Jurong Lake Gardens",
+				"LATITUDE" : 1.3341926,
+				"LONGITUDE" : 103.7266767,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SW",
+				"INC_CRC" : "684C133DA3C69AC7",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8476872, 1.3611842000000252 ]
+			},
+			"properties" : {
+				"OBJECTID" : 47,
+				"NAME" : "River Plains @ Bishan-Ang Mo Kio Park",
+				"LATITUDE" : 1.3611842,
+				"LONGITUDE" : 103.8476872,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "052CE461FFA947EC",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.89970599999998, 1.2968553000000043 ]
+			},
+			"properties" : {
+				"OBJECTID" : 48,
+				"NAME" : "Coastal PlayGrove @ East Coast Park, Area B",
+				"LATITUDE" : 1.2968553,
+				"LONGITUDE" : 103.899706,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "A8772E4FE8333107",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76471040000001, 1.2941791999999737 ]
+			},
+			"properties" : {
+				"OBJECTID" : 321,
+				"NAME" : "Nature Playgarden @ West Coast Park (Area 3)",
+				"LATITUDE" : 1.2941792,
+				"LONGITUDE" : 103.7647104,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SW",
+				"INC_CRC" : "685C881314667266",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8424516, 1.4245085000000017 ]
+			},
+			"properties" : {
+				"OBJECTID" : 322,
+				"NAME" : "Nature Playgarden @ Yishun Park",
+				"LATITUDE" : 1.4245085,
+				"LONGITUDE" : 103.8424516,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "73B177E6AD080811",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88820470000002, 1.3040525000000116 ]
+			},
+			"properties" : {
+				"OBJECTID" : 323,
+				"NAME" : "Nature Playgarden @ Arthur Park",
+				"LATITUDE" : 1.3040525,
+				"LONGITUDE" : 103.8882047,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "B22071570CAE1DB0",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.95048559999998, 1.3813165000000254 ]
+			},
+			"properties" : {
+				"OBJECTID" : 324,
+				"NAME" : "Nature Playgarden @ Pasir Ris Park",
+				"LATITUDE" : 1.3813165,
+				"LONGITUDE" : 103.9504856,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NE",
+				"INC_CRC" : "67F9618E94E90D3C",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83664190000002, 1.4615220000000022 ]
+			},
+			"properties" : {
+				"OBJECTID" : 325,
+				"NAME" : "Nature Playgarden @ Sembawang Park",
+				"LATITUDE" : 1.461522,
+				"LONGITUDE" : 103.8366419,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "E2D31DFFF3C55CFF",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.92478469999998, 1.3043743000000063 ]
+			},
+			"properties" : {
+				"OBJECTID" : 326,
+				"NAME" : "KPMG Wellness Garden @ East Coast Park (Area D)",
+				"LATITUDE" : 1.3043743,
+				"LONGITUDE" : 103.9247847,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "117E1A0C61780D0E",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.92257719999998, 1.4090851999999927 ]
+			},
+			"properties" : {
+				"OBJECTID" : 36,
+				"NAME" : "Casuarina Exploration @ Coney Island Park",
+				"LATITUDE" : 1.4090852,
+				"LONGITUDE" : 103.9225772,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NE",
+				"INC_CRC" : "3688FDC05D09CC5A",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.77918899999997, 1.4497294999999895 ]
+			},
+			"properties" : {
+				"OBJECTID" : 37,
+				"NAME" : "Nature Playgarden @ Admiralty Park",
+				"LATITUDE" : 1.4497295,
+				"LONGITUDE" : 103.779189,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "9B3EE06976240C93",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.88426179999999, 1.3998718999999937 ]
+			},
+			"properties" : {
+				"OBJECTID" : 38,
+				"NAME" : "Nature Playgarden @ Sengkang Riverside Park",
+				"LATITUDE" : 1.3998719,
+				"LONGITUDE" : 103.8842618,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NE",
+				"INC_CRC" : "3ED1569EEFC0EAB3",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94072770000002, 1.363897800000018 ]
+			},
+			"properties" : {
+				"OBJECTID" : 327,
+				"NAME" : "Nature Playgarden @ Tampines (West) Boulevard Park",
+				"LATITUDE" : 1.3638978,
+				"LONGITUDE" : 103.9407277,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NE",
+				"INC_CRC" : "DCD1F878C2FF8190",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7921005, 1.3068304999999896 ]
+			},
+			"properties" : {
+				"OBJECTID" : 328,
+				"NAME" : "Nature Playgarden @ Buona Vista Community Node",
+				"LATITUDE" : 1.3068305,
+				"LONGITUDE" : 103.7921005,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "7CD6B1676593EE7F",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.84004290000001, 1.4279996999999867 ]
+			},
+			"properties" : {
+				"OBJECTID" : 329,
+				"NAME" : "Nature Playgarden @ Yishun Pond Park",
+				"LATITUDE" : 1.4279997,
+				"LONGITUDE" : 103.8400429,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "BA6B73C6CE44806F",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.76269339999999, 1.2970912999999769 ]
+			},
+			"properties" : {
+				"OBJECTID" : 330,
+				"NAME" : "Nature Playgarden @ West Coast Park (Area 2)",
+				"LATITUDE" : 1.2970913,
+				"LONGITUDE" : 103.7626934,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SW",
+				"INC_CRC" : "97D0E1798C1EF6E5",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.94384980000001, 1.3616293000000042 ]
+			},
+			"properties" : {
+				"OBJECTID" : 331,
+				"NAME" : "Nature Playgarden @ Tampines (East) Boulevard Park",
+				"LATITUDE" : 1.3616293,
+				"LONGITUDE" : 103.9438498,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NE",
+				"INC_CRC" : "DB0D58F8652B6DC8",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.8745844, 1.3403491999999915 ]
+			},
+			"properties" : {
+				"OBJECTID" : 332,
+				"NAME" : "Adventure Playwoods @ Bidadari Park",
+				"LATITUDE" : 1.3403492,
+				"LONGITUDE" : 103.8745844,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "24A70C9A97B17E02",
+				"FMEL_UPD_D" : "20260519105152"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.92234880000001, 1.3343993999999952 ]
+			},
+			"properties" : {
+				"OBJECTID" : 333,
+				"NAME" : "Nature Playgarden @ Bedok Town Park",
+				"LATITUDE" : 1.3343994,
+				"LONGITUDE" : 103.9223488,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SE",
+				"INC_CRC" : "FECABBE75D6AD226",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.75243979999999, 1.36731020000002 ]
+			},
+			"properties" : {
+				"OBJECTID" : 334,
+				"NAME" : "Nature Playgarden @ Bukit Gombak Park",
+				"LATITUDE" : 1.3673102,
+				"LONGITUDE" : 103.7524398,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "SW",
+				"INC_CRC" : "CDBCD3928ABDBFD4",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.83495729999999, 1.2928402000000006 ]
+			},
+			"properties" : {
+				"OBJECTID" : 335,
+				"NAME" : "Nature Playgarden @ Kim Seng Park",
+				"LATITUDE" : 1.2928402,
+				"LONGITUDE" : 103.8349573,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "1099E18E9176E82C",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81012179999999, 1.313696900000025 ]
+			},
+			"properties" : {
+				"OBJECTID" : 336,
+				"NAME" : "COMO Adventure Grove @ Singapore Botanic Gardens",
+				"LATITUDE" : 1.3136969,
+				"LONGITUDE" : 103.8101218,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "5061A41FE083ADEE",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.81846189999999, 1.302545500000008 ]
+			},
+			"properties" : {
+				"OBJECTID" : 337,
+				"NAME" : "Nature Playgarden @ Camp Road Interim Park",
+				"LATITUDE" : 1.3025455,
+				"LONGITUDE" : 103.8184619,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "FEBE96A62C4024C0",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79077310000002, 1.3030535999999984 ]
+			},
+			"properties" : {
+				"OBJECTID" : 338,
+				"NAME" : "Nature Playgarden @ One-north Park ",
+				"LATITUDE" : 1.3030536,
+				"LONGITUDE" : 103.7907731,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "93F43D52D2E12790",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79207589999999, 1.2756987000000208 ]
+			},
+			"properties" : {
+				"OBJECTID" : 339,
+				"NAME" : "Nature Playgarden @ Pasir Panjang Park",
+				"LATITUDE" : 1.2756987,
+				"LONGITUDE" : 103.7920759,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "Central",
+				"INC_CRC" : "6A8B67990508DB99",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.78401689999998, 1.3459839000000215 ]
+			},
+			"properties" : {
+				"OBJECTID" : 340,
+				"NAME" : "Forest Exploration Trail @ Rifle Range Nature Park ",
+				"LATITUDE" : 1.3459839,
+				"LONGITUDE" : 103.7840169,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "714C58F5AAF14D66",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.7522538, 1.3893823999999881 ]
+			},
+			"properties" : {
+				"OBJECTID" : 341,
+				"NAME" : "Nature Playgarden @ Villa Verde Park",
+				"LATITUDE" : 1.3893824,
+				"LONGITUDE" : 103.7522538,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "E2F024E4F385C416",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 103.79251420000003, 1.4252217999999743 ]
+			},
+			"properties" : {
+				"OBJECTID" : 342,
+				"NAME" : "Nature Playgarden @ Woodlands Healing Garden",
+				"LATITUDE" : 1.4252218,
+				"LONGITUDE" : 103.7925142,
+				"DESCRIPTION" : "Nature playgardens are outdoor play spaces designed to provide play and development opportunities within an open-ended biophilic environment that encourages unstructured child-led play.",
+				"CDC" : "NW",
+				"INC_CRC" : "B8B2872300C4E9BF",
+				"FMEL_UPD_D" : "20260514153745"
+			}
+		}
+	]
+}

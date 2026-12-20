@@ -1,0 +1,16 @@
+{
+  "name": "Community in Bloom (CIB)",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_f91a8b057cfb2bebf2e531ad8061e1c1",
+  "source_url": "https://data.gov.sg/datasets/d_f91a8b057cfb2bebf2e531ad8061e1c1/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:54:35.363819+00:00",
+  "source_last_updated_at": "2024-11-21T17:24:29+08:00",
+  "attribution": "Contains information from the Community in Bloom (CIB) dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Indicative access locations; a registered community garden may not be publicly accessible. Check with the garden operator.",
+  "fixture_file": "nparks_community_gardens_2024-11-21.geojson",
+  "fixture_bytes": 457805,
+  "fixture_sha256": "86fca13022b34267f057ab1e5d0e29049b28ef922fea272961291c0b0e83431b",
+  "prepared_at": "2026-11-27T02:59:37.894886+00:00"
+}

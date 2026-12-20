@@ -1,0 +1,13 @@
+{
+  "name": "LTA Bicycle Rack (GEOJSON)",
+  "publisher": "Land Transport Authority",
+  "dataset_id": "d_937424cca6d1617288a82a7aeb89f76d",
+  "source_url": "https://data.gov.sg/datasets/d_937424cca6d1617288a82a7aeb89f76d/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-23T18:20:14Z",
+  "source_last_updated_at": "2024-06-06T14:48:44+08:00",
+  "checksum_sha256": "a9b25aa7000eb3065d557b60970788544050fd010cf9c35b0ee3fb6bb6d1da09",
+  "attribution": "Contains information from the LTA Bicycle Rack (GEOJSON) dataset, Land Transport Authority, via data.gov.sg.",
+  "modifications": "None; full dataset retained (396 point features).",
+  "usage_note": "Mapped rack locations only. Capacity is the source rack count, not live availability. A mapped rack is not proof that it is present, usable, secure, covered or undamaged today."
+}

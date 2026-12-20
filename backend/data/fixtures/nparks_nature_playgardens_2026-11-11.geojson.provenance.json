@@ -1,0 +1,16 @@
+{
+  "name": "Nature Playgardens",
+  "publisher": "National Parks Board",
+  "dataset_id": "d_0bb9834ae2256f7840bd6cb5129d1113",
+  "source_url": "https://data.gov.sg/datasets/d_0bb9834ae2256f7840bd6cb5129d1113/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-27T02:55:22.527447+00:00",
+  "source_last_updated_at": "2026-11-11T15:38:25+08:00",
+  "attribution": "Contains information from the Nature Playgardens dataset, National Parks Board, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Location only; play features and opening arrangements can change. Check NParks before travelling.",
+  "fixture_file": "nparks_nature_playgardens_2026-11-11.geojson",
+  "fixture_bytes": 21760,
+  "fixture_sha256": "748e675ca57fa83d608de3dccf244ce6fb5bc1505ee0b2ddd5967d26cb410012",
+  "prepared_at": "2026-11-27T02:59:37.893924+00:00"
+}

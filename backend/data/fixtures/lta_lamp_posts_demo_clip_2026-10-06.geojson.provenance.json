@@ -1,0 +1,12 @@
+{
+  "name": "LTA Lamp Post - demo corridor clip",
+  "publisher": "Land Transport Authority",
+  "dataset_id": "d_ca109de3e83efdd9a10bc5f3dda70a98",
+  "source_url": "https://data.gov.sg/datasets/d_ca109de3e83efdd9a10bc5f3dda70a98/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-22T06:40:00Z",
+  "source_last_updated_at": "2026-10-06T10:07:04+08:00",
+  "attribution": "Contains information from the LTA Lamp Post dataset, Land Transport Authority, via data.gov.sg.",
+  "modifications": "Clipped to 250 m around the four demo route lines. 1130 of the full dataset's features retained. This is a demo size reduction, not a completeness filter.",
+  "usage_note": "Mapped-lamp proximity only; not lighting coverage and not proof of illumination or night safety."
+}

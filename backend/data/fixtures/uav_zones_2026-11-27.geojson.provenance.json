@@ -1,0 +1,102 @@
+{
+  "name": "Singapore unmanned aircraft flying-zone snapshot",
+  "version": "uav-2026-11-27",
+  "retrieved_at": "2026-11-27T01:29:43.586327+00:00",
+  "generated_by": "scripts/build_uav_fixture.py",
+  "checksum_sha256": "0400a988baef68b5826528c1c4a9aefac44cd0e81a6181481203a5de4c468d1a",
+  "feature_count": 228,
+  "counts_by_source": {
+    "caas_uav_zone_layers": 21,
+    "mha_uav_protected": 166,
+    "nparks_uav_prohibited": 41
+  },
+  "sources": {
+    "caas_uav_zone_layers": {
+      "name": "OneMap Drone Query \u2014 CAAS no-fly zones and UAFA layers",
+      "publisher": "Civil Aviation Authority of Singapore",
+      "source_url": "https://www.onemap.gov.sg/droneQuery",
+      "caas_reference": "https://www.caas.gov.sg/unmanned-aircraft/no-fly-zones-and-ua-flying-areas/",
+      "aip_uafa_reference": "https://aim-sg.caas.gov.sg/aim-content/uploads/aip/17-SEP-2026/AIP/2026-09-03-000000/pdf/SG-ENR-5.5.pdf",
+      "access_method": "Snapshot of the layers displayed by the OneMap Drone Query tool. The tool's theme responses were retrieved on 2026-11-27; this is not a documented bulk API.",
+      "layer_metadata": {
+        "boundary_5km": {
+          "theme_name": "Areas within 5km of aerodromes",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2026-09-02T10:46:51+00:00",
+          "published_at": "2016-01-20T00:00:00+00:00",
+          "feature_count": 5
+        },
+        "prohibited_areas": {
+          "theme_name": "Areas within Prohibited Areas",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2022-03-21T16:21:46+00:00",
+          "published_at": "2016-01-20T00:00:00+00:00",
+          "feature_count": 2
+        },
+        "restricted_areaspoly": {
+          "theme_name": "Areas within Restricted Areas",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2024-12-24T12:07:03+00:00",
+          "published_at": "2016-07-18T00:00:00+00:00",
+          "feature_count": 5
+        },
+        "danger_areas": {
+          "theme_name": "Areas within Danger Areas",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2022-08-10T15:28:20+00:00",
+          "published_at": "2016-01-20T00:00:00+00:00",
+          "feature_count": 5
+        },
+        "caas_uafa_open_areas": {
+          "theme_name": "UAFA Open use areas",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2024-07-31T11:59:51+00:00",
+          "published_at": "2024-08-08T00:00:00+00:00",
+          "feature_count": 2
+        },
+        "caas_uafa_comm_areas": {
+          "theme_name": "UAFA Community-led areas",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2025-10-16T22:02:49+00:00",
+          "published_at": "2022-01-26T00:00:00+00:00",
+          "feature_count": 1
+        },
+        "tra_poly": {
+          "theme_name": "Areas within a Temporary Restricted Area",
+          "owner": "CIVIL AVIATION AUTHORITY OF SINGAPORE",
+          "source_updated_at": "2026-10-09T09:36:15+00:00",
+          "published_at": "2025-05-20T00:00:00+00:00",
+          "feature_count": 1
+        }
+      },
+      "modifications": "Source LatLng strings converted to GeoJSON coordinates exactly; Dover Road and Pandan Reservoir UAFA point markers replaced by the AIP ENR 5.5 boundary polygons, with the OneMap marker retained in source_attributes.onemap_marker.",
+      "license_note": "OneMap \u00a9 Singapore Land Authority. CAAS layer terms apply. This demo snapshot is attributed in the UI; verify terms before any production redistribution."
+    },
+    "nparks_uav_prohibited": {
+      "name": "Prohibited Drone flying areas at NParks Nature Reserves, Nature Parks and Gardens",
+      "publisher": "National Parks Board",
+      "dataset_id": "d_15457a8f67905fb6ed890fca2ebac5f7",
+      "source_url": "https://data.gov.sg/datasets/d_15457a8f67905fb6ed890fca2ebac5f7/view",
+      "license": "Singapore Open Data Licence (data.gov.sg)",
+      "attribution": "Contains information from the NParks prohibited drone flying areas dataset, National Parks Board, via data.gov.sg.",
+      "source_last_updated_at": "2026-10-29T10:06:49+08:00",
+      "modifications": "None; source attributes and geometry retained."
+    },
+    "mha_uav_protected": {
+      "name": "Protected Areas under the Air Navigation Act (OneMap Drone Query layer)",
+      "publisher": "Ministry of Home Affairs",
+      "source_url": "https://www.onemap.gov.sg/droneQuery",
+      "access_method": "Snapshot of the OneMap Drone Query 'Protected Areas under Air Navigation Act' layer retrieved on 2026-11-27.",
+      "modifications": "Source LatLng strings converted to GeoJSON coordinates exactly.",
+      "license_note": "OneMap \u00a9 Singapore Land Authority. MHA layer terms apply. This demo snapshot is attributed in the UI; verify terms before any production redistribution.",
+      "layer_metadata": {
+        "theme_name": "Protected Area under Section 7 Air Navigation Act",
+        "owner": "MINISTRY OF HOME AFFAIRS",
+        "source_updated_at": "2024-04-23T16:48:44+00:00",
+        "published_at": "2015-06-02T00:00:00+00:00",
+        "feature_count": 166
+      }
+    }
+  },
+  "usage_note": "This layer is a point-in-time snapshot for trip planning. It is not exhaustive, not a permit, and not legal advice. Temporary restrictions and permit rules change; OneMap's Drone Query is the authoritative check before every flight."
+}

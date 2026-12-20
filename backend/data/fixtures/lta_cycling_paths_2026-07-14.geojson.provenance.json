@@ -1,0 +1,16 @@
+{
+  "name": "Cycling Path Network (GEOJSON)",
+  "publisher": "Land Transport Authority",
+  "dataset_id": "d_8f468b25193f64be8a16fa7d8f60f553",
+  "source_url": "https://data.gov.sg/datasets/d_8f468b25193f64be8a16fa7d8f60f553/view",
+  "license": "Singapore Open Data Licence (data.gov.sg)",
+  "retrieved_at": "2026-11-22T06:40:00Z",
+  "source_last_updated_at": "2026-07-14T10:06:45+08:00",
+  "attribution": "Contains information from the Cycling Path Network (GEOJSON) dataset, Land Transport Authority, via data.gov.sg.",
+  "modifications": "None. Full official snapshot archived for reproducible demo ingestion.",
+  "usage_note": "Mapped geometry is not field verification of rideability, access, lighting or traffic conditions.",
+  "fixture_file": "lta_cycling_paths_2026-07-14.geojson",
+  "fixture_bytes": 4896738,
+  "fixture_sha256": "80288a2b1e08b9af00b3f03cf5af41cca18b1e46dfbc7f106468266d177cc199",
+  "prepared_at": "2026-11-22T06:49:38.748256+00:00"
+}
